@@ -42,9 +42,13 @@ The options above are only available for players not yet on our confirmed cheate
 * **"Report"**  
   * When clicked, the patch will send information about the reported player to allow us to verify potential cheating and take action if necessary. <sub>Please only report players for cheating; we will not take action for any other reason.</sub>
 
-# **"Servers"** - Tab 
+# **"Servers"** - Tab
 
-When selected, this opens the **"Servers"** tab, which includes a server browser.
+When selected, this opens the **"Servers"** tab, you will be greeted with an Info-Page and a clickable Button **"Enable Server-Browser"**.
+
+![Servers Tab - Enable Button](https://github.com/user-attachments/assets/4235233f-4516-4979-9b74-3e174ea3248f)
+
+When pressed, the Info-Page will be replaced with the Server-Browser.
 
 ![Server Tab](https://github.com/user-attachments/assets/072cfeab-0c8f-402b-b1c4-b247f05e2312)
 
@@ -58,7 +62,7 @@ This list is divided into three columns:
 * **"DLC"**  
   * Each row indicates whether the server is hosting DLC maps, with a dash (—) representing a "normal" server and a check mark (✓) representing a "DLC" server.
 
-<sub>Note: Once the ingame search has been used, the server browser will be region-locked. To revert this, you must restart your game.</sub>
+<sub>Note: Once the ingame search has been used, the server browser will be region-locked. When the Server-Browser has been enabled, ingame queuing may not work as expected. To revert this, you must restart your game.</sub>
 
 ## Server Info
 
