@@ -52,7 +52,7 @@ When pressed, the Info-Page will be replaced with the Server-Browser.
 
 ![Server Tab](https://github.com/user-attachments/assets/072cfeab-0c8f-402b-b1c4-b247f05e2312)
 
-Here, you can see a list of servers that currently have players connected. If you have just started the game, this list may take a moment to fully load. If you are connected to a server, that row will be highlighted.
+Here, you can see a list of servers that currently have players connected. If you have just enabled the Server-Browser, this list may take a moment to fully load. If you are connected to a server, that row will be highlighted.
 
 This list is divided into three columns:
 * **"Server"**  
