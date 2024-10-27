@@ -4,7 +4,7 @@ As soon as the patch is injected into the **Call of Duty: Black Ops 3** process,
 
 ![Insert Toast](https://github.com/user-attachments/assets/2f2d1c36-30e1-462c-8087-dc11074e22c1)
 
-From now on, you can access the Ingame User Interface by pressing the **"Insert"** key on your keyboard.
+From now on, you can access the Ingame User Interface by pressing the **"Insert"** key on your keyboard. <sub>This also closes the Ingame User Interface.</sub>
 
 # **"Players"** - Tab
 
@@ -16,7 +16,7 @@ Here you can see a list of players connected, including yourself _(highlighted)_
 
 This list is divided into three columns:
 * **Wrench Icon**  
-  * Each row contains a clickable user icon.
+  * Each row contains a [clickable](https://github.com/notnightwolf/cleanopsT7/wiki/Full-Explanation-of-the-Ingame-User-Interface#user-icon) user icon.
 * **"Name"**  
   * Each row displays the name of a different user.
 * **"SteamID64"**  
@@ -41,3 +41,37 @@ The options above are only available for players not yet on our confirmed cheate
   * Opens the player’s Steam profile in the Steam Overlay.
 * **"Report"**  
   * When clicked, the patch will send information about the reported player to allow us to verify potential cheating and take action if necessary. <sub>Please only report players for cheating; we will not take action for any other reason.</sub>
+
+# **"Servers"** - Tab 
+
+When selected, this opens the **"Servers"** tab, which includes a server browser.
+
+![Server Tab](https://github.com/user-attachments/assets/072cfeab-0c8f-402b-b1c4-b247f05e2312)
+
+Here, you can see a list of servers that currently have players connected. If you have just started the game, this list may take a moment to fully load. If you are connected to a server, that row will be highlighted.
+
+This list is divided into three columns:
+* **"Server"**  
+  * Each row is [clickable](https://github.com/notnightwolf/cleanopsT7/wiki/Full-Explanation-of-the-Ingame-User-Interface#server-info) and shows information about the current game mode and the server’s location.
+* **"Clients"**  
+  * Each row displays the current number of connected users and the maximum allowed.
+* **"DLC"**  
+  * Each row indicates whether the server is hosting DLC maps, with a dash (—) representing a "normal" server and a check mark (✓) representing a "DLC" server.
+
+<sub>Note: Once the ingame search has been used, the server browser will be region-locked. To revert this, you must restart your game.</sub>
+
+## Server Info
+
+When clicked, a small **Server Info** window appears.
+
+![Server Tab + Server Info Window](https://github.com/user-attachments/assets/e9dc619b-b749-42bb-8055-46af32595e05)
+
+In this window, you will see more detailed information about the server's location. The clickable **"Join Server"** button allows you to join any server you select in the server browser.
+
+## "Region-Filter"
+
+Above the list on the left side, there is a clickable dropdown menu that allows you to filter for a specific region if needed.
+
+![Server Tab - Region Dropdown](https://github.com/user-attachments/assets/90733583-d34d-427e-9264-eef8bd39895b)
+
+To the right, it displays the current number of servers found by the patch. Servers without connected players will not appear in the server browser.
