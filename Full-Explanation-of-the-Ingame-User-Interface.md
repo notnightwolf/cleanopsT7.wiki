@@ -12,7 +12,7 @@ Upon first opening the Ingame User Interface, the initial page you see is the **
 
 ![Players Tab](https://github.com/user-attachments/assets/aa70828c-45bf-4cd8-9c31-7ca64b0d8d71)
 
-Here you can see a list of players connected, including yourself _(highlighted)_, other players in your party, or even everyone in the lobby.
+Here you can see a list of players connected, including yourself _(highlighted)_, friends _(highlighted)_, other players in your party, or even everyone in the lobby.
 
 This list is divided into three columns:
 * **Wrench Icon**  
@@ -26,9 +26,11 @@ This list is divided into three columns:
 
 When clicked, a small **Player Settings** window appears.
 
-![Player Tab - Player Settings Window](https://github.com/user-attachments/assets/5fb78785-8aac-45f4-ae09-265724583cff)
+![Player Tab - Player Settigns Window](https://github.com/user-attachments/assets/16fc9f27-1f33-4673-b300-8edb87de1141)
 
-In this window, you will have several clickable options:
+
+
+At the top of this window, you will see the **in-game username** and **Steam username** of the selected player. Below, you will have several clickable options:
 
 * **"Vote Kick"**  
   * Initiates an ingame votekick function. This only works when a majority of players in the lobby can vote (requires an ingame menu like cleanopsT7). <sub>Note: This action will be announced on the server along with your ingame name, potentially making you a target for malicious behavior from other players.</sub>
