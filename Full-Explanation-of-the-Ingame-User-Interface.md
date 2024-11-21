@@ -81,3 +81,48 @@ Above the list on the left side, there is a clickable dropdown menu that allows 
 ![Server Tab - Region Dropdown](https://github.com/user-attachments/assets/90733583-d34d-427e-9264-eef8bd39895b)
 
 To the right, it displays the current number of servers found by the patch. Servers without connected players will not appear in the server browser.
+
+# **"Tools"** - Tab
+
+When selected, this opens the **"Tools"** tab, which contains three expandable submenus.
+
+![Tools](https://github.com/user-attachments/assets/606f2f04-5d52-40c2-9a95-1843cf4d5c76)
+
+## **Host Only / Voting**
+
+The first two submenus provide several game options.
+
+![Tools - Game + Voting](https://github.com/user-attachments/assets/f4eda292-5fd2-450c-96a5-6211800373f1)
+
+### **Host Only**
+
+This menu contains options that are only available when you are the host of a game. You can only host games in **Custom Games**, **Story Mode**, or **Zombies Mode**.
+
+Here, you can select from different **Game Modes** and **Maps** using dropdown menus. Once you’ve made your selection, click the **arrow icon** next to the dropdown to confirm your choice.
+
+Below these dropdown menus, you will find several buttons:
+
+* **"Launch"**  
+  * Launches the game immediately without a 10-second timer.
+* **"End"**  
+  * Ends the current game session instantly.
+* **"Restart"**  
+  * Fully restarts the current game session.
+* **"Fast Restart"**  
+  * Instantly restarts the current game session without reloading assets.
+
+### **Voting**
+
+This submenu provides the ability to start a majority vote on **Maps** and **Game Modes**. Here, you can select from different Game Modes and Maps using dropdown menus. Once you’ve made your selection, click the **arrow icon** next to the dropdown to confirm your choice.
+
+* Initiates an ingame voting function. This only works when a majority of players in the lobby can vote (requires an ingame menu like cleanopsT7). <sub>Note: This action will be announced on the server along with your ingame name, potentially making you a target for malicious behavior from other players.</sub>
+
+With **"Vote Yes"** and **"Vote No"** you can Vote for an existing Ingame Vote.
+
+## **Spoofing**
+
+The third submenu, **"Spoofing"**, lets you edit your in-game **Clan Tag** and **Username**.
+
+![Tools - Spoofing](https://github.com/user-attachments/assets/6ffc841b-a2a3-453c-bae3-620063ed2fb7)
+
+Simply enter a custom **Clan Tag** or **Username** of your choice. Once you’ve made your selection, click the **arrow icon** next to the dropdown to confirm your choice. When you restart your game with the patch, the last Name and Clan Tag you entered here will automatically be reused.
