@@ -10,7 +10,7 @@ From now on, you can access the Ingame User Interface by pressing the **"Insert"
 
 Upon first opening the Ingame User Interface, the initial page you see is the **"Players"** tab.
 
-![Players Tab](https://github.com/user-attachments/assets/aa70828c-45bf-4cd8-9c31-7ca64b0d8d71)
+![Player Tab](https://github.com/user-attachments/assets/092bd078-20c1-4f2f-b3b3-139865ba73fe)
 
 Here you can see a list of players connected, including yourself _(highlighted)_, friends _(highlighted)_, other players in your party, or even everyone in the lobby.
 
@@ -20,15 +20,13 @@ This list is divided into three columns:
 * **"Name"**  
   * Each row displays the name of a different user.
 * **"SteamID64"**  
-  * Click to copy the user’s SteamID64.
+  * Each row displays the last 4 digits of a SteamID64, click to copy the user’s entire SteamID64.
 
 ## User Icon
 
 When clicked, a small **Player Settings** window appears.
 
-![Player Tab - Player Settigns Window](https://github.com/user-attachments/assets/16fc9f27-1f33-4673-b300-8edb87de1141)
-
-
+![Player Tab - Player Settigns Window](https://github.com/user-attachments/assets/5ca19ab7-a504-46b9-980b-8bde9f7e2f60)
 
 At the top of this window, you will see the **in-game username** and **Steam username** of the selected player. Below, you will have several clickable options:
 
@@ -92,7 +90,7 @@ When selected, this opens the **"Tools"** tab, which contains three expandable s
 
 The first two submenus provide several game options.
 
-![Tools - Game + Voting](https://github.com/user-attachments/assets/f4eda292-5fd2-450c-96a5-6211800373f1)
+![Tools - Game + Voting](https://github.com/user-attachments/assets/b0f44f3e-3141-43e4-922e-45a61906ccdf)
 
 ### **Host Only**
 
@@ -113,11 +111,9 @@ Below these dropdown menus, you will find several buttons:
 
 ### **Voting**
 
-This submenu provides the ability to start a majority vote on **Maps** and **Game Modes**. Here, you can select from different Game Modes and Maps using dropdown menus. Once you’ve made your selection, click the **arrow icon** next to the dropdown to confirm your choice.
+This submenu provides the ability to start a majority vote on **Maps** and **Game Modes**. Here, you can select from different Game Modes and Maps using dropdown menus. Once you’ve made your selection, click **"vote"** next to the dropdown to confirm your choice.
 
 * Initiates an ingame voting function. This only works when a majority of players in the lobby can vote (requires an ingame menu like cleanopsT7). <sub>Note: This action will be announced on the server along with your ingame name, potentially making you a target for malicious behavior from other players.</sub>
-
-With **"Vote Yes"** and **"Vote No"** you can Vote for an existing Ingame Vote.
 
 ## **Spoofing**
 
