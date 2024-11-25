@@ -6,6 +6,8 @@ As soon as the patch is injected into the **Call of Duty: Black Ops 3** process,
 
 From now on, you can access the Ingame User Interface by pressing the **"Insert"** key on your keyboard. <sub>This also closes the Ingame User Interface.</sub>
 
+To Change this Key, navigate to your cleanops folder inside your Game directory and change the Value inside the "hotkey.txt" file to any of [these](https://learn.microsoft.com/en-us/windows/win32/inputdev/virtual-key-codes) "0x.." Values.
+
 # "Players" - Tab
 
 Upon first opening the Ingame User Interface, the initial page you see is the **"Players"** tab.
