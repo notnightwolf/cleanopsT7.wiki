@@ -1,6 +1,6 @@
 # Startup Toast
 
-As soon as the patch is injected into the **Call of Duty: Black Ops 3** process, you will see a Toast Notification in the bottom right corner.
+If the patch has been injected successfully into the **Call of Duty: Black Ops 3** process, you will see a Toast Notification in the bottom right corner just at the end of the Startup Animation.
 
 ![Insert Toast](https://github.com/user-attachments/assets/2f2d1c36-30e1-462c-8087-dc11074e22c1)
 
@@ -12,13 +12,13 @@ To Change this Key, navigate to your cleanops folder inside your Game directory 
 
 Upon first opening the Ingame User Interface, the initial page you see is the **"Players"** tab.
 
-![Player Tab](https://github.com/user-attachments/assets/092bd078-20c1-4f2f-b3b3-139865ba73fe)
+![Player Tab](https://github.com/user-attachments/assets/cc6c3109-8266-499a-9ca4-1090411cae52)
 
 Here you can see a list of players connected, including yourself _(highlighted)_, friends _(highlighted)_, other players in your party, or even everyone in the lobby.
 
 This list is divided into three columns:
 * **Wrench Icon**  
-  * Each row contains a  clickable [user icon](https://github.com/notnightwolf/cleanopsT7/wiki/Full-Explanation-of-the-Ingame-User-Interface#user-icon).
+  * Each row contains a clickable [user icon](https://github.com/notnightwolf/cleanopsT7/wiki/Full-Explanation-of-the-Ingame-User-Interface#user-icon).
 * **"Name"**  
   * Each row displays the name of a different user.
 * **"SteamID64"**  
@@ -28,7 +28,7 @@ This list is divided into three columns:
 
 When clicked, a small **Player Settings** window appears.
 
-![Player Tab - Player Settigns Window](https://github.com/user-attachments/assets/5ca19ab7-a504-46b9-980b-8bde9f7e2f60)
+![Player Tab - Player Settigns Window](https://github.com/user-attachments/assets/ae87192f-3056-45e0-ba09-01015e038a4d)
 
 At the top of this window, you will see the **in-game username** and **Steam username** of the selected player. Below, you will have several clickable options:
 
@@ -42,35 +42,29 @@ The options above are only available for players not yet on our confirmed cheate
 * **"View Steam Profile"**  
   * Opens the player’s Steam profile in the Steam Overlay.
 * **"Report"**  
-  * When clicked, the patch will send information about the reported player to allow us to verify potential cheating and take action if necessary. <sub>Please only report players for cheating; we will not take action for any other reason.</sub>
+  * When clicked, the patch will send information about the reported player to allow us to verify potential cheating and take action if necessary. <sub>Please only report players for cheating; we will not take action for any other reason. Reporting **Once** is enough.</sub>
 
 # "Servers" - Tab
 
-When selected, this opens the **"Servers"** tab, you will be greeted with an Info-Page and a clickable Button **"Enable Server-Browser"**.
+When selected, this opens the **"Servers"** tab.
 
-![Servers Tab - Enable Button](https://github.com/user-attachments/assets/4235233f-4516-4979-9b74-3e174ea3248f)
+![Server Tab](https://github.com/user-attachments/assets/bec1f652-3edf-4cde-8991-a37810ecafb8)
 
-When pressed, the Info-Page will be replaced with the Server-Browser.
-
-![Server Tab](https://github.com/user-attachments/assets/072cfeab-0c8f-402b-b1c4-b247f05e2312)
-
-Here, you can see a list of servers that currently have players connected. If you have just enabled the Server-Browser, this list may take a moment to fully load. If you are connected to a server, that row will be highlighted.
+Here, you can see a list of servers that currently have players connected. If you are connected to a server, that row will be highlighted.
 
 This list is divided into three columns:
 * **"Server"**  
-  * Each row is [clickable](https://github.com/notnightwolf/cleanopsT7/wiki/Full-Explanation-of-the-Ingame-User-Interface#server-info) and shows information about the current game mode and the server’s location.
+  * Each row is [clickable](https://github.com/notnightwolf/cleanopsT7/wiki/Full-Explanation-of-the-Ingame-User-Interface#server-info) and shows information about the current game mode, map and the server’s location.
 * **"Clients"**  
   * Each row displays the current number of connected users and the maximum allowed.
 * **"DLC"**  
   * Each row indicates whether the server is hosting DLC maps, with a dash (—) representing a "normal" server and a check mark (✓) representing a "DLC" server.
 
-<sub>Note: Once the ingame search has been used, the server browser will be region-locked. When the Server-Browser has been enabled, ingame queuing may not work as expected. To revert this, you must restart your game.</sub>
-
 ## Server Info
 
 When clicked, a small **Server Info** window appears.
 
-![Server Tab + Server Info Window](https://github.com/user-attachments/assets/e9dc619b-b749-42bb-8055-46af32595e05)
+![Server Tab + Server Info Window](https://github.com/user-attachments/assets/d319fb33-99ae-43bf-be83-914013c3e72d)
 
 In this window, you will see more detailed information about the server's location. The clickable **"Join Server"** button allows you to join any server you select in the server browser.
 
@@ -78,7 +72,7 @@ In this window, you will see more detailed information about the server's locati
 
 Above the list on the left side, there is a clickable dropdown menu that allows you to filter for a specific region if needed.
 
-![Server Tab - Region Dropdown](https://github.com/user-attachments/assets/90733583-d34d-427e-9264-eef8bd39895b)
+![Server Tab - Region Dropdown](https://github.com/user-attachments/assets/61bacd23-7151-47ef-ae46-dba1d18d5329)
 
 To the right, it displays the current number of servers found by the patch. Servers without connected players will not appear in the server browser.
 
@@ -121,26 +115,30 @@ This submenu provides the ability to start a majority vote on **Maps** and **Gam
 
 The third submenu, **"Spoofing"**, lets you edit your in-game **Clan Tag** and **Username**.
 
-![Tools - Spoofing](https://github.com/user-attachments/assets/6ffc841b-a2a3-453c-bae3-620063ed2fb7)
+![Tools - Spoofing](https://github.com/user-attachments/assets/24bbaaeb-82c2-4e2d-a032-c879cf378620)
 
 Simply enter a custom **Clan Tag** or **Username** of your choice. Once you’ve made your selection, click the **arrow icon** next to the dropdown to confirm your choice. When you restart your game with the patch, the last Name and Clan Tag you entered here will automatically be reused.
 
+
+* **"Spoof DLC"**
+  * This Checkbox, will allow you to play DLC Maps in Private Games, if either you or another Cleanops User is Host. This only works if you have the Files for the ingame selected Map. <sub>Note: We will not provide any Files in any way - ever.</sub>
+
 # "Settings" - Tab  
 
-When selected, this opens the **"Settings"** tab, which contains four expandable submenus.
+When selected, this opens the **"Settings"** tab, which contains three expandable submenus.
 
-![Settings](https://github.com/user-attachments/assets/e5a6e831-1e24-409c-8f26-3ef424434f66)
+![Settings](https://github.com/user-attachments/assets/bd9bf1e8-5732-491b-bff5-a0cce271f207)
 
 ## "Appearance"
 
 The **"Appearance"** submenu allows you to customize various visual aspects of the interface.
 
-![Settings - Appearance](https://github.com/user-attachments/assets/3b37220b-99f3-4548-9304-1df20575b6e8)
+![Settings - Appearance](https://github.com/user-attachments/assets/898b54ab-63d2-4294-84c6-5de87fa2a69d)
 
 * **"Primary Color"**
   * Adjusts the primary color of the interface. You can manually modify the RGB and alpha values or click the color square to open the **Color Picker**.
 
-    ![Settings - Appearance - Color Picker](https://github.com/user-attachments/assets/e0c0662b-9e74-46b2-9d2b-761c32ff4978)
+    ![Settings - Appearance - Color Picker](https://github.com/user-attachments/assets/d94df79b-0fc5-462d-a3a0-a82ceff5572f)
 
 * **"Secondary Color"**
   * Adjusts the secondary color of the interface, used for highlights and accents. The same **Color Picker** functionality is available here.
@@ -148,10 +146,7 @@ The **"Appearance"** submenu allows you to customize various visual aspects of t
 * **"Background"**
   * Lets you choose a custom background image for the interface.
 
-    ![Settings - Appearance - Background Image](https://github.com/user-attachments/assets/eada83a4-fb9f-4e0a-8efc-f0a061d5d525)
-
-* **"Open Directory"**
-  * Opens the folder where background images are stored. You can place your own image files in this directory to use them in the patch.
+    ![Settings - Appearance - Background Image](https://github.com/user-attachments/assets/94932bad-266b-4010-bbbb-929b23e92254)
 
 * **"Darkness"**
   * A Slider to adjust the brightness of the interface background. A higher value darkens the background for better text visibility.
@@ -159,11 +154,23 @@ The **"Appearance"** submenu allows you to customize various visual aspects of t
 * **"Sync Color With In-Game UI"**
   * Syncs the primary color with the in-game UI elements.
 
+* **"Font"**
+  * Let's you choose a different Font to be used in the Cleanops User Interface.
+
+    ![Settings - Appearance - Font](https://github.com/user-attachments/assets/208012b1-76f6-46a5-a64b-63bb3fe259e4)
+
+* **"Font Size"**
+  * A Slider to adjust the Font Size in the Cleanops User Interface as not every Font scales the same.
+
+
+* **"Open Directory"**
+  * Opens the Cleanops Folder inside your Black Ops 3 Directory. Background Images, Fonts and options files are stored here. You can place your own Image- or Font Files inside the "backgrounds" and "fonts" Folders within this directory to use them in Cleanops.
+
 ## "ImGui Toast"
 
 The **"ImGui Toasts"** submenu allows you to toggle on or off various in-game notifications that appear in the bottom right corner.
 
-![Settings - ImGui Toasts](https://github.com/user-attachments/assets/b460db49-735a-42dc-8444-f5f8fe58c2bc)
+![Settings - ImGui Toasts](https://github.com/user-attachments/assets/3ae2c3be-ae88-4bcc-b198-ad674f642e13)
 
 These toasts are triggered by different actions, such as:
 
@@ -188,7 +195,7 @@ You can selectively enable or disable these toast notifications by checking/unch
 
 The **"Protections"** submenu allows you to toggle on or off certain types of Protections.
 
-![Settings - Protections](https://github.com/user-attachments/assets/1bcae806-c283-407b-b20b-4d81c2267cb3)
+![Settings - Protections](https://github.com/user-attachments/assets/c8327072-4aad-490b-a47a-3c5847bb67e9)
 
 * **"Info Requests"**
   * Decide who can request your ingame Information. Protects you from just anyone trying to join your Party, tracking your online Status or possibly trying to harm you.
@@ -201,13 +208,7 @@ The **"Protections"** submenu allows you to toggle on or off certain types of Pr
 
 For every one of these options you can choose to allow "Everyone", "Friends Only" _(Steam Friends)_ or simply "None", inside each dropdown menu.
 
-![Settings - Protections - Select](https://github.com/user-attachments/assets/9f31b5eb-7522-4f60-be59-5646741df0d1)
-
-## "Blacklist"
-
-The **"Blacklist"** submenu simply gives you the Option to manually refresh the Blacklist. This may only be useful when a new Cheater has been added to the Blacklist while you are in a running game, otherwise the Blacklist updates automaticly. 
-
-![Settings - Refresh Blacklist](https://github.com/user-attachments/assets/15240056-604a-42cb-a532-2c1067bb5352)
+![Settings - Protections - Select](https://github.com/user-attachments/assets/8c4256ab-0211-4296-a3e8-e5f86e973f32)
 
 # "Logs" - Tab
 
