@@ -78,15 +78,15 @@ To the right, it displays the current number of servers found by the patch. Serv
 
 # "Tools" - Tab
 
-When selected, this opens the **"Tools"** tab, which contains three expandable submenus.
+When selected, this opens the **"Tools"** tab, which contains four expandable submenus.
 
-![Tools](https://github.com/user-attachments/assets/606f2f04-5d52-40c2-9a95-1843cf4d5c76)
+![Tools](https://github.com/user-attachments/assets/f9fb87d0-0428-45aa-8788-1d8e24c0b160)
 
 ## **Host Only / Voting**
 
 The first two submenus provide several game options.
 
-![Tools - Game + Voting](https://github.com/user-attachments/assets/b0f44f3e-3141-43e4-922e-45a61906ccdf)
+![Tools - Game + Voting](https://github.com/user-attachments/assets/589df804-8f5e-4787-9131-bdfb0baf8084)
 
 ### "Host Only"
 
@@ -115,7 +115,7 @@ This submenu provides the ability to start a majority vote on **Maps** and **Gam
 
 The third submenu, **"Spoofing"**, lets you edit your in-game **Clan Tag** and **Username**.
 
-![Tools - Spoofing](https://github.com/user-attachments/assets/24bbaaeb-82c2-4e2d-a032-c879cf378620)
+![Tools - Spoofing](https://github.com/user-attachments/assets/badb8cf7-0fce-423a-83b4-2da6ff6c14c1)
 
 Simply enter a custom **Clan Tag** or **Username** of your choice. Once you’ve made your selection, click the **arrow icon** next to the dropdown to confirm your choice. When you restart your game with the patch, the last Name and Clan Tag you entered here will automatically be reused.
 
@@ -123,22 +123,30 @@ Simply enter a custom **Clan Tag** or **Username** of your choice. Once you’ve
 * **"Spoof DLC"**
   * This Checkbox, will allow you to play DLC Maps in Private Games, if either you or another Cleanops User is Host. This only works if you have the Files for the ingame selected Map. <sub>Note: We will not provide any Files in any way - ever.</sub>
 
+## "Theater"
+
+This Submenu only provides a Single textfield.
+
+![Tools - Theater](https://github.com/user-attachments/assets/6824859e-d6ce-4901-ba27-1277f348a4ba)
+
+You can enter any Users SteamID64 to view their recent games in Theatre mode. Simply enter an ID, click the Arrow to the right of the textfield to confirm. Then Navigate to the Theatre mode in Black ops 3 and Select a Match of your choice. <sub>This Feature is mainly used by Cleanops-Admins to process User-Reports.</sub>
+
 # "Settings" - Tab  
 
-When selected, this opens the **"Settings"** tab, which contains three expandable submenus.
+When selected, this opens the **"Settings"** tab, which contains four expandable submenus.
 
-![Settings](https://github.com/user-attachments/assets/bd9bf1e8-5732-491b-bff5-a0cce271f207)
+![Settings](https://github.com/user-attachments/assets/953d29c4-84bb-4533-a6a2-12ad814cf214)
 
 ## "Appearance"
 
 The **"Appearance"** submenu allows you to customize various visual aspects of the interface.
 
-![Settings - Appearance](https://github.com/user-attachments/assets/898b54ab-63d2-4294-84c6-5de87fa2a69d)
+![Settings - Appearance](https://github.com/user-attachments/assets/1097e597-3a50-4275-9ed4-cabb025bf935)
 
 * **"Primary Color"**
   * Adjusts the primary color of the interface. You can manually modify the RGB and alpha values or click the color square to open the **Color Picker**.
 
-    ![Settings - Appearance - Color Picker](https://github.com/user-attachments/assets/d94df79b-0fc5-462d-a3a0-a82ceff5572f)
+    ![Settings - Appearance - Color Picker](https://github.com/user-attachments/assets/eaa94707-5eec-4a46-94a1-f2f9699c664e)
 
 * **"Secondary Color"**
   * Adjusts the secondary color of the interface, used for highlights and accents. The same **Color Picker** functionality is available here.
@@ -146,7 +154,7 @@ The **"Appearance"** submenu allows you to customize various visual aspects of t
 * **"Background"**
   * Lets you choose a custom background image for the interface.
 
-    ![Settings - Appearance - Background Image](https://github.com/user-attachments/assets/94932bad-266b-4010-bbbb-929b23e92254)
+    ![Settings - Appearance - Background Image](https://github.com/user-attachments/assets/5d2b3b1a-7191-463a-bfff-3cdd4c8743bb)
 
 * **"Darkness"**
   * A Slider to adjust the brightness of the interface background. A higher value darkens the background for better text visibility.
@@ -157,7 +165,7 @@ The **"Appearance"** submenu allows you to customize various visual aspects of t
 * **"Font"**
   * Let's you choose a different Font to be used in the Cleanops User Interface.
 
-    ![Settings - Appearance - Font](https://github.com/user-attachments/assets/208012b1-76f6-46a5-a64b-63bb3fe259e4)
+    ![Settings - Appearance - Font](https://github.com/user-attachments/assets/a2f94ae5-786d-49a8-b207-d6d966da1aa4)
 
 * **"Font Size"**
   * A Slider to adjust the Font Size in the Cleanops User Interface as not every Font scales the same.
@@ -170,7 +178,7 @@ The **"Appearance"** submenu allows you to customize various visual aspects of t
 
 The **"ImGui Toasts"** submenu allows you to toggle on or off various in-game notifications that appear in the bottom right corner.
 
-![Settings - ImGui Toasts](https://github.com/user-attachments/assets/3ae2c3be-ae88-4bcc-b198-ad674f642e13)
+![Settings - ImGui Toasts](https://github.com/user-attachments/assets/f1d6c019-cb1e-4ac6-b0f0-4a74b07c8e39)
 
 These toasts are triggered by different actions, such as:
 
@@ -195,7 +203,7 @@ You can selectively enable or disable these toast notifications by checking/unch
 
 The **"Protections"** submenu allows you to toggle on or off certain types of Protections.
 
-![Settings - Protections](https://github.com/user-attachments/assets/c8327072-4aad-490b-a47a-3c5847bb67e9)
+![Settings - Protections](https://github.com/user-attachments/assets/54b406d2-7d32-4a8c-9955-72bf34423fd9)
 
 * **"Info Requests"**
   * Decide who can request your ingame Information. Protects you from just anyone trying to join your Party, tracking your online Status or possibly trying to harm you.
@@ -208,7 +216,15 @@ The **"Protections"** submenu allows you to toggle on or off certain types of Pr
 
 For every one of these options you can choose to allow "Everyone", "Friends Only" _(Steam Friends)_ or simply "None", inside each dropdown menu.
 
-![Settings - Protections - Select](https://github.com/user-attachments/assets/8c4256ab-0211-4296-a3e8-e5f86e973f32)
+![Settings - Protections - Select](https://github.com/user-attachments/assets/e411ff95-b721-45e9-8cd6-c4909106a6d1)
+
+## "Discord"
+
+This Submenu provides Discord related features.
+
+![Settings - Discord](https://github.com/user-attachments/assets/8c97dbcc-56c1-467c-966f-b697f6458d89)
+
+You can choose to disable the "Discord Rich Presence" with the Checkbox and you can Join our Discord server from here if you haven't already.😁
 
 # "Logs" - Tab
 
