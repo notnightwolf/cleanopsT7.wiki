@@ -3,8 +3,6 @@
 This part of the wiki explains some technical details about the CleanOps Patch.
 If you have any further questions, ask us on our [Discord](https://discord.gg/3hR2ffzhfV).
 
-# General and Technical Information
-
 ## General Information
 
 ### Purpose of the Patch
