@@ -13,7 +13,7 @@ The CleanOps T7 Patch was created to enable everyone to safely play *Call of Dut
 #### **IP-Spoofing**
 - Protects players from potential targeted attacks by masking their real IP addresses.
 - Minimizes the risk of DoS attacks or other network-based exploits.
-> You will need to switch to a Custom Games or Zombies Lobby for your friends to be able to join your party, as the game requires the real IP address for this action. You can switch back to Public Multiplayer once you reach your desired Party Size.
+> You will need to have your [Protections](https://github.com/notnightwolf/cleanopsT7/wiki/Full-Explanation-of-the-Ingame-User-Interface#protections) Settings set to either **"Friends Only"** or **"Everyone"** for your friends to be able to join your party, as the game requires the real IP address for this action. You can switch that back to your previous Setting once you reach your desired Party Size.
 
 #### **Exploit Patching**
 - Addresses many well-known exploits, including those used to crash or kick players, or gain unfair advantages during gameplay.
