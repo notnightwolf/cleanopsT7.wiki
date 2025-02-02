@@ -4,7 +4,7 @@ If the patch has been injected successfully into the **Call of Duty: Black Ops 3
 
 ![Insert Toast](https://github.com/user-attachments/assets/2f2d1c36-30e1-462c-8087-dc11074e22c1)
 
-From now on, you can access the Ingame User Interface by pressing the **"Insert"** key on your keyboard. This Hotkey can also be changed in the **"Tools"** Tab under [System](https://github.com/notnightwolf/cleanopsT7/wiki/Full-Explanation-of-the-Ingame-User-Interface#) <sub>This also closes the Ingame User Interface.</sub>
+From now on, you can access the Ingame User Interface by pressing the **"Insert"** key on your keyboard. This Hotkey can also be changed in the **"Tools"** Tab under [System](https://github.com/notnightwolf/cleanopsT7/wiki/Full-Explanation-of-the-Ingame-User-Interface#system) <sub>This also closes the Ingame User Interface.</sub>
 
 # "Players" - Tab
 
