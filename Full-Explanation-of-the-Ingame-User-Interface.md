@@ -4,9 +4,7 @@ If the patch has been injected successfully into the **Call of Duty: Black Ops 3
 
 ![Insert Toast](https://github.com/user-attachments/assets/2f2d1c36-30e1-462c-8087-dc11074e22c1)
 
-From now on, you can access the Ingame User Interface by pressing the **"Insert"** key on your keyboard. <sub>This also closes the Ingame User Interface.</sub>
-
-To Change this Key, navigate to your cleanops folder inside your Game directory and change the Value inside the "hotkey.txt" file to any of [these](https://learn.microsoft.com/en-us/windows/win32/inputdev/virtual-key-codes) "0x.." Values.
+From now on, you can access the Ingame User Interface by pressing the **"Insert"** key on your keyboard. This Hotkey can also be changed in the **"Tools"** Tab under [System](https://github.com/notnightwolf/cleanopsT7/wiki/Full-Explanation-of-the-Ingame-User-Interface#) <sub>This also closes the Ingame User Interface.</sub>
 
 # "Players" - Tab
 
@@ -28,7 +26,7 @@ This list is divided into three columns:
 
 When clicked, a small **Player Settings** window appears.
 
-![Player Tab - Player Settigns Window](https://github.com/user-attachments/assets/ae87192f-3056-45e0-ba09-01015e038a4d)
+![Player Tab - Player Settigns Window](https://github.com/user-attachments/assets/8580318f-2731-45a2-9573-1453f062077c)
 
 At the top of this window, you will see the **in-game username** and **Steam username** of the selected player. Below, you will have several clickable options:
 
@@ -133,20 +131,20 @@ You can enter any Users SteamID64 to view their recent games in Theatre mode. Si
 
 # "Settings" - Tab  
 
-When selected, this opens the **"Settings"** tab, which contains four expandable submenus.
+When selected, this opens the **"Settings"** tab, which contains five expandable submenus.
 
-![Settings](https://github.com/user-attachments/assets/953d29c4-84bb-4533-a6a2-12ad814cf214)
+![Settings](https://github.com/user-attachments/assets/fd4d22fb-3922-40a1-93bf-e8534fbfe1ea)
 
 ## "Appearance"
 
 The **"Appearance"** submenu allows you to customize various visual aspects of the interface.
 
-![Settings - Appearance](https://github.com/user-attachments/assets/1097e597-3a50-4275-9ed4-cabb025bf935)
+![Settings - Appearance](https://github.com/user-attachments/assets/c703aaca-9faf-4bb1-aa45-a078bc42f6f1)
 
 * **"Primary Color"**
   * Adjusts the primary color of the interface. You can manually modify the RGB and alpha values or click the color square to open the **Color Picker**.
 
-    ![Settings - Appearance - Color Picker](https://github.com/user-attachments/assets/eaa94707-5eec-4a46-94a1-f2f9699c664e)
+    ![Settings - Appearance - Color Picker](https://github.com/user-attachments/assets/fc02fba2-cb3b-45a5-87b4-3922f2397267)
 
 * **"Secondary Color"**
   * Adjusts the secondary color of the interface, used for highlights and accents. The same **Color Picker** functionality is available here.
@@ -154,7 +152,7 @@ The **"Appearance"** submenu allows you to customize various visual aspects of t
 * **"Background"**
   * Lets you choose a custom background image for the interface.
 
-    ![Settings - Appearance - Background Image](https://github.com/user-attachments/assets/5d2b3b1a-7191-463a-bfff-3cdd4c8743bb)
+    ![Settings - Appearance - Background Image](https://github.com/user-attachments/assets/5c59310b-5bbc-49d0-af6d-baaec27d5095)
 
 * **"Darkness"**
   * A Slider to adjust the brightness of the interface background. A higher value darkens the background for better text visibility.
@@ -165,20 +163,16 @@ The **"Appearance"** submenu allows you to customize various visual aspects of t
 * **"Font"**
   * Let's you choose a different Font to be used in the Cleanops User Interface.
 
-    ![Settings - Appearance - Font](https://github.com/user-attachments/assets/a2f94ae5-786d-49a8-b207-d6d966da1aa4)
+    ![Settings - Appearance - Font](https://github.com/user-attachments/assets/01f324bb-0776-4617-845d-250381cafc2d)
 
 * **"Font Size"**
   * A Slider to adjust the Font Size in the Cleanops User Interface as not every Font scales the same.
-
-
-* **"Open Directory"**
-  * Opens the Cleanops Folder inside your Black Ops 3 Directory. Background Images, Fonts and options files are stored here. You can place your own Image- or Font Files inside the "backgrounds" and "fonts" Folders within this directory to use them in Cleanops.
 
 ## "ImGui Toast"
 
 The **"ImGui Toasts"** submenu allows you to toggle on or off various in-game notifications that appear in the bottom right corner.
 
-![Settings - ImGui Toasts](https://github.com/user-attachments/assets/f1d6c019-cb1e-4ac6-b0f0-4a74b07c8e39)
+![Settings - ImGui Toasts](https://github.com/user-attachments/assets/3fed280e-aaa7-4e4b-97fa-a37d3a485742)
 
 These toasts are triggered by different actions, such as:
 
@@ -187,9 +181,6 @@ These toasts are triggered by different actions, such as:
 
 * **"Blocked Info Requests"**
   * An Attempt to request your ingame Information, has been blocked by cleanops.
-
-* **"Info Responses"**
-  * The Server or Player you may have tried to join, responded with ingame Information.
 
 * **"Prevented Lobby joins"**
   * A Player, that tried to join your Lobby through your SteamID64, has been prevented from joining the Lobby.
@@ -203,7 +194,7 @@ You can selectively enable or disable these toast notifications by checking/unch
 
 The **"Protections"** submenu allows you to toggle on or off certain types of Protections.
 
-![Settings - Protections](https://github.com/user-attachments/assets/54b406d2-7d32-4a8c-9955-72bf34423fd9)
+![Settings - Protections](https://github.com/user-attachments/assets/d9411264-affe-48f3-affd-a9f3befe79b0)
 
 * **"Info Requests"**
   * Decide who can request your ingame Information. Protects you from just anyone trying to join your Party, tracking your online Status or possibly trying to harm you.
@@ -216,15 +207,29 @@ The **"Protections"** submenu allows you to toggle on or off certain types of Pr
 
 For every one of these options you can choose to allow "Everyone", "Friends Only" _(Steam Friends)_ or simply "None", inside each dropdown menu.
 
-![Settings - Protections - Select](https://github.com/user-attachments/assets/e411ff95-b721-45e9-8cd6-c4909106a6d1)
+![Settings - Protections - Select](https://github.com/user-attachments/assets/443eeee7-7109-4074-8fee-1d2c116c96a8)
 
 ## "Discord"
 
 This Submenu provides Discord related features.
 
-![Settings - Discord](https://github.com/user-attachments/assets/8c97dbcc-56c1-467c-966f-b697f6458d89)
+![Settings - Discord](https://github.com/user-attachments/assets/d92f8141-5a35-4e92-9112-c883bc97b3d8)
 
 You can choose to disable the "Discord Rich Presence" with the Checkbox and you can Join our Discord server from here if you haven't already.😁
+
+## "System"
+
+This Submenu provices Cleanops related options.
+
+![Settings - System](https://github.com/user-attachments/assets/251e90ab-a271-4fc3-98fd-e14ec1ae152e)
+
+* **"Hotkey Value"** - Textfield
+
+  * You can Change the Hotkey that opens the Cleanops User Interface
+  * To the right of this Textfield is a Button **"available hotkey"** that openes a Website where you can lookup these Key Values.
+
+* **"Open Directory"**
+  * Opens the Cleanops Folder inside your Black Ops 3 Directory. Background Images, Fonts and options files are stored here. You can place your own Image- or Font Files inside the "backgrounds" and "fonts" Folders within this directory to use them in Cleanops.
 
 # "Logs" - Tab
 
