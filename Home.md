@@ -1,11 +1,15 @@
-# CleanopsT7 Wiki!
+# CleanOpsT7 Wiki
 
-Welcome to our cleanopsT7 Wiki.
+Your resource for everything related to the CleanOps T7 Patch for *Call of Duty: Black Ops III*.
 
-This Wiki contains Documentation of our Patch
+## Quick Navigation
 
-## General information about our Project.
+- **[General & Technical Information](https://github.com/notnightwolf/cleanopsT7/wiki/General-and-Technical-Information)**  
+  Get an overview of the patch’s purpose, features, and technical details.
 
-[General and Technical Information](https://github.com/notnightwolf/cleanopsT7/wiki/General-and-Technical-Information)
+- **[User Interface Documentation](https://github.com/notnightwolf/cleanopsT7/wiki/Full-Explanation-of-the-Ingame-User-Interface)**  
+  Learn how to use and customize the in-game UI.
 
-[User Interface Documentation](https://github.com/notnightwolf/cleanopsT7/wiki/Full-Explanation-of-the-Ingame-User-Interface)
+For further help or questions, join our community on [Discord](https://discord.gg/3hR2ffzhfV).
+
+Happy gaming!
