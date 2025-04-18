@@ -26,16 +26,9 @@ This list is divided into three columns:
 
 When clicked, a small **Player Settings** window appears.
 
-![Player Tab - Player Settigns Window](https://github.com/user-attachments/assets/8580318f-2731-45a2-9573-1453f062077c)
+![Player Tab - Player Settigns Window](https://github.com/user-attachments/assets/181a272b-c028-414e-a591-5f5a0df85c31)
 
-At the top of this window, you will see the **in-game username** and **Steam username** of the selected player. Below, you will have several clickable options:
-
-* **"Vote Kick"**  
-  * Initiates an ingame votekick function. This only works when a majority of players in the lobby can vote (requires an ingame menu like cleanopsT7). <sub>Note: This action will be announced on the server along with your ingame name, potentially making you a target for malicious behavior from other players.</sub>
-* **"Vote Ban"** _(temporary)_  
-  * Initiates an ingame temporary voteban function, only working if a majority of players can vote (requires an ingame menu like cleanopsT7). The targeted player may temporarily be unable to rejoin the server. <sub>Note: This action will be announced on the server along with your ingame name, potentially making you a target for malicious behavior from other players.</sub>
-
-The options above are only available for players not yet on our confirmed cheater list, giving you the ability to take action yourself immediately.
+At the top of this window, you will see the **in-game username** and **Steam username** of the selected player. Below, you will have two clickable options:
 
 * **"View Steam Profile"**  
   * Opens the player’s Steam profile in the Steam Overlay.
@@ -46,9 +39,9 @@ The options above are only available for players not yet on our confirmed cheate
 
 When selected, this opens the **"Servers"** tab.
 
-![Server Tab](https://github.com/user-attachments/assets/bec1f652-3edf-4cde-8991-a37810ecafb8)
+![Server Tab](https://github.com/user-attachments/assets/85f0240c-306a-4a2a-aca5-dc3b7d30693c)
 
-Here, you can see a list of servers that currently have players connected. If you are connected to a server, that row will be highlighted.
+Here, you can see a list of servers that currently have players connected, sorted from top to bottom by playercount. If you are connected to a server, that row will be highlighted.
 
 This list is divided into three columns:
 * **"Server"**  
@@ -62,7 +55,7 @@ This list is divided into three columns:
 
 When clicked, a small **Server Info** window appears.
 
-![Server Tab + Server Info Window](https://github.com/user-attachments/assets/d319fb33-99ae-43bf-be83-914013c3e72d)
+![Server Tab + Server Info Window](https://github.com/user-attachments/assets/62e38e8f-bc58-4e45-8bcc-cb755be7587a)
 
 In this window, you will see more detailed information about the server's location. The clickable **"Join Server"** button allows you to join any server you select in the server browser.
 
@@ -70,21 +63,21 @@ In this window, you will see more detailed information about the server's locati
 
 Above the list on the left side, there is a clickable dropdown menu that allows you to filter for a specific region if needed.
 
-![Server Tab - Region Dropdown](https://github.com/user-attachments/assets/61bacd23-7151-47ef-ae46-dba1d18d5329)
+![Server Tab - Region Dropdown](https://github.com/user-attachments/assets/497c2c8c-d562-4597-971c-a3a10261a823)
 
 To the right, it displays the current number of servers found by the patch. Servers without connected players will not appear in the server browser.
 
 # "Tools" - Tab
 
-When selected, this opens the **"Tools"** tab, which contains four expandable submenus.
+When selected, this opens the **"Tools"** tab, which contains five expandable submenus.
 
-![Tools](https://github.com/user-attachments/assets/f9fb87d0-0428-45aa-8788-1d8e24c0b160)
+![Tools](https://github.com/user-attachments/assets/ec6bd373-8c91-40f4-a25b-f3144d803da8)
 
 ## **Host Only / Voting**
 
 The first two submenus provide several game options.
 
-![Tools - Game + Voting](https://github.com/user-attachments/assets/589df804-8f5e-4787-9131-bdfb0baf8084)
+![Tools - Game + Voting](https://github.com/user-attachments/assets/afbc3104-378d-47db-be9f-933f6c8bce38)
 
 ### "Host Only"
 
@@ -113,7 +106,7 @@ This submenu provides the ability to start a majority vote on **Maps** and **Gam
 
 The third submenu, **"Spoofing"**, lets you edit your in-game **Clan Tag** and **Username**.
 
-![Tools - Spoofing](https://github.com/user-attachments/assets/badb8cf7-0fce-423a-83b4-2da6ff6c14c1)
+![Tools - Spoofing](https://github.com/user-attachments/assets/b18ec865-e8af-409d-89e7-0390dfcee11a)
 
 Simply enter a custom **Clan Tag** or **Username** of your choice. Once you’ve made your selection, click the **arrow icon** next to the dropdown to confirm your choice. When you restart your game with the patch, the last Name and Clan Tag you entered here will automatically be reused.
 
@@ -125,11 +118,27 @@ Simply enter a custom **Clan Tag** or **Username** of your choice. Once you’ve
 
 This Submenu only provides a Single textfield.
 
-![Tools - Theater](https://github.com/user-attachments/assets/6824859e-d6ce-4901-ba27-1277f348a4ba)
+![Tools - Theater](https://github.com/user-attachments/assets/4a195da2-1dfb-4603-9f5c-376e236e471b)
 
-You can enter any Users SteamID64 to view their recent games in Theatre mode. Simply enter an ID, click the Arrow to the right of the textfield to confirm. Then Navigate to the Theatre mode in Black ops 3 and Select a Match of your choice. <sub>This Feature is mainly used by Cleanops-Admins to process User-Reports.</sub>
+You can enter any Users SteamID64 to view their recent games in Theater mode. Simply enter an ID, click the Arrow to the right of the textfield to confirm. Then Navigate to the Theater mode in Black ops 3 and Select a Match of your choice. <sub>This Feature is mainly used by Cleanops-Admins to process User-Reports.</sub>
 
-# "Settings" - Tab  
+## Troubleshooting
+
+The **"Troubleshooting"** submenu is designed to help you quickly recover from certain in-game issues, such as being stuck in a loading screen or experiencing a bluescreen.
+
+![Tools - Troubleshooting](https://github.com/user-attachments/assets/8dc06083-665c-4ae4-8311-91249ff7c434)
+
+It includes two simple but effective tools:
+
+* **"Server Disconnect"**
+  * Instantly disconnects you from your current server. Useful if you're stuck in a lobby or unable to leave a match through normal means.
+
+* **"Reload Lobby"**
+  * Reloads your current lobby state. This can help if the game fails to transition properly between menus or gets stuck after matchmaking.
+
+<sub>These tools are intended to provide quick, non-invasive recovery options without needing to restart the entire game.</sub>
+
+# "Settings" - Tab
 
 When selected, this opens the **"Settings"** tab, which contains five expandable submenus.
 
@@ -172,7 +181,7 @@ The **"Appearance"** submenu allows you to customize various visual aspects of t
 
 The **"ImGui Toasts"** submenu allows you to toggle on or off various in-game notifications that appear in the bottom right corner.
 
-![Settings - ImGui Toasts](https://github.com/user-attachments/assets/3fed280e-aaa7-4e4b-97fa-a37d3a485742)
+![Settings - ImGui Toasts](https://github.com/user-attachments/assets/ea5839f2-67e8-40c2-b1be-8910629a32a2)
 
 These toasts are triggered by different actions, such as:
 
@@ -181,9 +190,6 @@ These toasts are triggered by different actions, such as:
 
 * **"Blocked Info Requests"**
   * An Attempt to request your ingame Information, has been blocked by cleanops.
-
-* **"Prevented Lobby joins"**
-  * A Player, that tried to join your Lobby through your SteamID64, has been prevented from joining the Lobby.
 
 * **"Exploit attempts"**
   * Notifiying you that a Player has possibly attempted to harm you (display popups, crash your game, kick you out, etc.).
@@ -194,42 +200,43 @@ You can selectively enable or disable these toast notifications by checking/unch
 
 The **"Protections"** submenu allows you to toggle on or off certain types of Protections.
 
-![Settings - Protections](https://github.com/user-attachments/assets/d9411264-affe-48f3-affd-a9f3befe79b0)
+![Settings - Protections](https://github.com/user-attachments/assets/5086ae71-0c4f-4a63-b915-9f1ce75b4363)
 
-* **"Info Requests"**
+* **"Networking"**
   * Decide who can request your ingame Information. Protects you from just anyone trying to join your Party, tracking your online Status or possibly trying to harm you.
-
-* **"Lobby Joining"**
-  * Decide on who can join your Lobby through your SteamID64, possibly stopping someone from following you onto a Server.
 
 * **"Voice Chat"**
   * Decide who you can hear on voicechat. (personal preference)
 
 For every one of these options you can choose to allow "Everyone", "Friends Only" _(Steam Friends)_ or simply "None", inside each dropdown menu.
 
-![Settings - Protections - Select](https://github.com/user-attachments/assets/443eeee7-7109-4074-8fee-1d2c116c96a8)
+![Settings - Protections - Select](https://github.com/user-attachments/assets/7aa30643-6ed0-4f40-a643-50323e3ce163)
 
 ## "Discord"
 
 This Submenu provides Discord related features.
 
-![Settings - Discord](https://github.com/user-attachments/assets/d92f8141-5a35-4e92-9112-c883bc97b3d8)
+![Settings - Discord](https://github.com/user-attachments/assets/7725b6aa-183a-4b2c-891e-c1d91cc39916)
 
 You can choose to disable the "Discord Rich Presence" with the Checkbox and you can Join our Discord server from here if you haven't already.😁
 
 ## "System"
 
-This Submenu provices Cleanops related options.
+This submenu provides Cleanops-related options.
 
-![Settings - System](https://github.com/user-attachments/assets/251e90ab-a271-4fc3-98fd-e14ec1ae152e)
+![Settings - System](https://github.com/user-attachments/assets/05b967c2-e2fe-472f-a94e-3b82292ff0d3)
 
-* **"Hotkey Value"** - Textfield
+* **"Open UI on Startup"** – Checkbox
+  * Determines whether the Cleanops User Interface should automatically open when the game starts. If enabled, the UI will appear right after the Intro Animation.
 
-  * You can Change the Hotkey that opens the Cleanops User Interface
-  * To the right of this Textfield is a Button **"available hotkey"** that openes a Website where you can lookup these Key Values.
+* **"Hotkey Value"** – Textfield
+  * Allows you to change the hotkey that opens the Cleanops User Interface.
+  * To the right of this field is a small arrow button, which must be clicked to confirm and apply your new key value.
+  * Next to the arrow is a ["available hotkeys"](https://learn.microsoft.com/en-us/windows/win32/inputdev/virtual-key-codes) button that opens a website where you can look up valid key values.
 
 * **"Open Directory"**
-  * Opens the Cleanops Folder inside your Black Ops 3 Directory. Background Images, Fonts and options files are stored here. You can place your own Image- or Font Files inside the "backgrounds" and "fonts" Folders within this directory to use them in Cleanops.
+  * Opens the Cleanops folder inside your **"Call of Duty Black Ops III"** directory.
+  * Background images, fonts, and config files are stored here. You can place your own image or font files into the respective **"backgrounds"** and **"fonts"** folders to use them in Cleanops.
 
 # "Logs" - Tab
 
