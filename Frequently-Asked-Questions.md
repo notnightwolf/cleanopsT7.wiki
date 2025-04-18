@@ -20,24 +20,16 @@ These actions, while safe in this context, are sometimes used by actual malware,
 4.  **Check Quarantine:** If the file disappears, check your antivirus quarantine section and restore the file, marking it as safe.
 5.  **Wait:** Sometimes, after an update, it takes a few days for Windows Defender to recognize the new file as safe after being submitted for analysis.
 
-## 2. How do I open the Clean Ops menu? / Insert key not working
+## 2. How do I open the Clean Ops menu?
 
 **Answer:**
 
-1.  **Check Injection:** First, ensure Clean Ops injected correctly. Look for the "Clean Ops T7" text in the top-right corner of your main menu screen. If it's not there, Clean Ops didn't load properly (see FAQ #1 about antivirus or FAQ #9 about skipped intro).
-2.  **Default Key:** The default key to open and close the Clean Ops menu is the **`Insert`** key.
-3.  **60% / Small Keyboards:** If you have a keyboard without a dedicated `Insert` key (like many 60% keyboards), you might need to use a function key combination (e.g., `Fn` + another key like `[` or `]`, check your keyboard manual) or change the hotkey.
-4.  **Changing the Hotkey:**
-    *   **In-Game (once the Clean Ops UI Appears):** Go to Settings -> System -> Hotkey Value. Click "available hotkeys" to find the desired key's *hexadecimal value* (e.g., `0x70` for F1) from the linked Microsoft page. Enter this value (including `0x`) into the text field and click the arrow button next to it to save.
-    *   **Via Config File (if you can't open the menu):**
-        1.  Close Black Ops 3 completely.
-        2.  Navigate to your Black Ops 3 installation folder, then into the `cleanops` subfolder (usually `C:\Program Files (x86)\Steam\steamapps\common\Call of Duty Black Ops III\cleanops`).
-        3.  Open the `config.json` file with a text editor (like Notepad).
-        4.  Find the `"Hotkey"` entry. It will look like `"Hotkey":"0x2D"` (0x2D is the default for Insert).
-        5.  Replace the `0x2D` part with the desired hexadecimal value (e.g., `0x70` for F1) from the [Microsoft Virtual-Key Codes page](https://learn.microsoft.com/en-us/windows/win32/inputdev/virtual-key-codes). Make sure to keep the quotes and the `0x` prefix. The line should look like `"Hotkey":"0x70"`.
-        6.  Save the `config.json` file.
-        7.  Relaunch the game using the Clean Ops launcher. Your new key should now open/close the menu.
+You can access the Ingame User Interface by pressing the **"Insert"** key on your keyboard.
 
+If that doesn't work:
+
+1.  **Check Injection:** First, ensure Clean Ops injected correctly. Look for the "Clean Ops T7" text in the top-right corner of your main menu screen. If it's not there, Clean Ops didn't load properly (see [FAQ #1](https://github.com/notnightwolf/cleanopsT7/wiki/Frequently-Asked-Questions#1-why-does-my-antivirus-flag-clean-ops-as-a-threat) about antivirus or [FAQ #9](https://github.com/notnightwolf/cleanopsT7/wiki/Frequently-Asked-Questions#9-clean-ops-doesnt-inject--menu-doesnt-appear--no-clean-ops-t7-text) about skipped intro).
+2.  **60% / Small Keyboards:** If you have a keyboard without a dedicated `Insert` key (like many 60% keyboards), you might need to use a function key combination (e.g., `Fn` + another key like `[` or `]`, check your keyboard manual) or change the hotkey [FAQ 8#](https://github.com/notnightwolf/cleanopsT7/wiki/Frequently-Asked-Questions#8-how-do-i-change-the-hotkey-for-the-menu).
 ## 3. How do I report a cheater?
 
 **Answer:**
@@ -48,19 +40,19 @@ The **mandatory** and preferred way to report a suspected cheater is through the
 2.  Navigate to the **"Players"** tab.
 3.  Find the player you suspect of cheating in the list.
 4.  Click the **user icon** (inside the wrench icon Column) next to their name.
-5.  In the window that pops up, click the **"Report"** button.
+5.  In the [window](https://github.com/notnightwolf/cleanopsT7/wiki/Full-Explanation-of-the-Ingame-User-Interface#user-icon) that pops up, click the **"Report"** button.
 
 **Why is this important?**
 *   Reporting this way sends crucial information about the current game session, the reported player's verified SteamID64, and your SteamID64 directly to the Clean Ops team.
 *   This helps verify the report's legitimacy and ensures the correct player is investigated, preventing issues with spoofed IDs or false accusations.
 
 **Additional Steps (Optional but helpful):**
-*   If you have video evidence (e.g., clips showing aimbotting, wallhacking, screen shaking), you can submit it by creating a **Report Ticket** in the #support channel on Discord and attaching the video link (e.g., YouTube, Medal.tv) or file. This is supplementary to the in-game report.
+*   If you have video evidence (e.g., clips showing aimbotting, wallhacking, screen shaking), you can submit it by creating a **Report Ticket** in the #support channel on our [Discord Server](https://discord.gg/3hR2ffzhfV) and attaching the video link (e.g., YouTube, Medal.tv) or file. This is supplementary to the in-game report.
 *   You can also use a Report Ticket for context if the situation is complex, but the in-game report is still needed first.
 
 **Note:** Reporting players for reasons other than cheating (e.g., toxic behavior, using specific weapons/perks) will not result in action. Reporting the same player multiple times in quick succession is unnecessary.
 
-## 4. Why does my Game crashe when launching / injecting / loading map / using UI?
+## 4. Why does my Game crash when launching / injecting / loading map / using UI?
 
 **Answer:**
 
@@ -74,7 +66,7 @@ Game crashes can have several causes when using Clean Ops. Here's a troubleshoot
 
     *   **Solution 1:** Ensure Discord is running *before* launching Clean Ops.
     *   **Solution 2 (If game crashes before UI opens):** Close the game. Edit the `config.json` file in the `cleanops` folder. Modify the line to be `"DiscordRichPresence":false`. Save the file and relaunch.
-    *   **Solution 3 (If UI opens):** Open the Clean Ops menu (Insert), go to Settings -> Discord, and uncheck "Discord Rich Presence".
+    *   **Solution 3 (If UI opens):** Open the Clean Ops menu (Insert), go to Settings -> [Discord](https://github.com/notnightwolf/cleanopsT7/wiki/Full-Explanation-of-the-Ingame-User-Interface#discord), and uncheck "Discord Rich Presence".
 
 3. **Mod/Tool Conflict:** Clean Ops conflicts with the original t7patch and potentially other mods/tools that modify game functions (like MXT). Running multiple can cause crashes.
 
@@ -101,7 +93,7 @@ This error message appears in the console window when launching `cleanopsT7.exe`
 
 1.  **Antivirus / Firewall Blocking:** Your antivirus (e.g., Bitdefender, Malwarebytes, Avast, etc.) or firewall might be blocking the download connection to GitHub or flagging the download itself.
 
-    *   **Solution:** Check your antivirus/firewall logs. Add an exclusion for `cleanopsT7.exe` and `cleanops.dll` ALSO potentially allow connections to GitHub or temporarily disable the AV/firewall during the first launch to download the files, then add exclusions and re-enable. See FAQ #1. For some users a PC restart after adding exclusions will help for it to take effect.
+    *   **Solution:** Check your antivirus/firewall logs. Add an exclusion for `cleanopsT7.exe` and `cleanops.dll` ALSO potentially allow connections to GitHub or temporarily disable the AV/firewall during the first launch to download the files, then add exclusions and re-enable. See [FAQ #1](https://github.com/notnightwolf/cleanopsT7/wiki/Frequently-Asked-Questions#1-why-does-my-antivirus-flag-clean-ops-as-a-threat). For some users a PC restart after adding exclusions will help for it to take effect.
 
 2.  **Network Issues:** A poor internet connection, VPN interference, or specific network settings could block direct downloads from GitHub.
 
@@ -118,7 +110,7 @@ This error message appears in the console window when launching `cleanopsT7.exe`
 **Troubleshooting Steps:**
 
 1.  Ensure `cleanopsT7.exe` is in the main Black Ops 3 directory (not inside the `cleanops` subfolder).
-2.  Check your antivirus quarantine and add necessary exclusions (FAQ #1).
+2.  Check your antivirus quarantine and add necessary exclusions [(FAQ #1)](https://github.com/notnightwolf/cleanopsT7/wiki/Frequently-Asked-Questions#1-why-does-my-antivirus-flag-clean-ops-as-a-threat).
 3.  Try running `cleanopsT7.exe` as Administrator.
 4.  Temporarily disable VPN/Firewall for testing.
 5.  Restart your PC (this has surprisingly fixed download/injection issues for some users).
@@ -163,9 +155,9 @@ Getting kicked or disconnected can happen for several reasons:
 
 5.  **Kicked by Clean Ops (False Positive/Bug - Rare):** In very rare cases, there might be a bug causing Clean Ops itself to kick you (e.g., a false positive on the spoofed ID check).
 
-    *   **Solution:** If it persists, open a support ticket with details.
+    *   **Solution:** If it persists, open a support ticket on our [Discord Server](https://discord.gg/3hR2ffzhfV) with details.
 
-6.  **Kicked for DLC Map (If Spoofing DLC):** If you enabled "Spoof DLC" in Clean Ops settings (Tools -> Spoofing) but don't actually own the DLC files, you will be kicked when a DLC map loads.
+6.  **Kicked for DLC Map (If Spoofing DLC):** If you enabled "Spoof DLC" in Clean Ops settings (Tools -> [Spoofing](https://github.com/notnightwolf/cleanopsT7/wiki/Full-Explanation-of-the-Ingame-User-Interface#spoofing)) but don't actually own the DLC files, you will be kicked when a DLC map loads.
 
     *   **Solution:** Disable "Spoof DLC" if you don't have the map files, or acquire the necessary files (Clean Ops does not provide these).
 
@@ -180,7 +172,7 @@ You can change the key used to open/close the Clean Ops menu (default is `Insert
 1.  **Using the In-Game UI (Recommended if possible):**
     *   Open the Clean Ops menu with the current hotkey (default: `Insert`).
     *   Go to the **"Settings"** tab.
-    *   Expand the **"System"** submenu.
+    *   Expand the ["System"](https://github.com/notnightwolf/cleanopsT7/wiki/Full-Explanation-of-the-Ingame-User-Interface#system) submenu.
     *   Find the **"Hotkey Value"** text field.
     *   Click the **"available hotkeys"** button next to it. This opens a Microsoft webpage listing Virtual-Key Codes.
     *   Find the key you want to use on the webpage and copy its **hexadecimal value** (the column starting with `0x..`). For example, F1 is `0x70`.
@@ -211,7 +203,7 @@ If you launch the game using `cleanopsT7.exe` but the "Clean Ops T7" text doesn'
 
 2.  **Antivirus Interference:** Your antivirus might be blocking the injection process itself or deleting `cleanops.dll` silently.
 
-    *   **Solution:** Double-check your antivirus quarantine and ensure `cleanops.dll` and potentially `cleanopsT7.exe` are excluded. See FAQ #1.
+    *   **Solution:** Double-check your antivirus quarantine and ensure `cleanops.dll` and potentially `cleanopsT7.exe` are excluded. See [FAQ #1](https://github.com/notnightwolf/cleanopsT7/wiki/Frequently-Asked-Questions#1-why-does-my-antivirus-flag-clean-ops-as-a-threat).
 
 3.  **Incorrect Launcher Usage:** You must launch the game *using* the `cleanopsT7.exe` file placed in your main Black Ops 3 directory. Launching `BlackOps3.exe` directly or via Steam library will not load Clean Ops. Injecting manually with tools like Process Hacker/System Informer is possible but requires specific timing (during intro) and bypasses the launcher's update checks.
 
@@ -257,7 +249,7 @@ If performance is significantly worse *only* with Clean Ops compared to vanilla 
 
 Clean Ops identifies and removes cheaters based on a **manually curated database**.
 
-1.  **Identification:** Cheaters are typically identified visually in-game by moderators, administrators, or reported by users (using the in-game report function, see FAQ #3). Obvious cheating behaviours (aimbotting, wallhacking, spinbotting, godmode, etc.) are the primary criteria. Reports *must* be verifiable (e.g., through live spectating, theater mode review if clear enough, or video proof). Modded stats/levels/classes alone are *not* grounds for adding someone to the blacklist.
+1.  **Identification:** Cheaters are typically identified visually in-game by moderators, administrators, or reported by users (using the in-game report function, see [FAQ #3](https://github.com/notnightwolf/cleanopsT7/wiki/Frequently-Asked-Questions#3-how-do-i-report-a-cheater)). Obvious cheating behaviours (aimbotting, wallhacking, spinbotting, godmode, etc.) are the primary criteria. Reports *must* be verifiable (e.g., through live spectating, theater mode review if clear enough, or video proof). Modded stats/levels/classes alone are *not* grounds for adding someone to the blacklist.
 2.  **Database:** Verified cheaters' SteamID64s are added to a central, secure database maintained by the Clean Ops team.
 3.  **Detection & Kicking:** When a player using Clean Ops joins or is in a multiplayer lobby, the patch checks the SteamID64 of every player present against the blacklist database.
 4.  If a match is found (i.e., a blacklisted player is in the lobby), Clean Ops automatically initiates an action to disconnect that specific player from the server session. This happens regardless of whether the cheater is using Clean Ops or not.
@@ -276,7 +268,7 @@ This issue is typically related to the **IP-Spoofing** feature in Clean Ops, whi
 
 **Solution:**
 
-*   Temporarily change the **Networking Protection** setting (Settings -> Protections) to "Friends Only" or "Everyone" but this partially defeats the purpose of IP spoofing while the setting is active. Remember to set it back to your preferred protection level afterwards.
+*   Temporarily change the "**Networking Protection** setting (Settings -> [Protections](https://github.com/notnightwolf/cleanopsT7/wiki/Full-Explanation-of-the-Ingame-User-Interface#protections)) to "Friends Only" or "Everyone" but this partially defeats the purpose of IP spoofing while the setting is active. Remember to set it back to your preferred protection level afterwards.
 
 ## 13. Does Clean Ops unlock items / camos / levels?
 
@@ -286,7 +278,7 @@ No, Clean Ops T7 **does not** include an "Unlock All" feature for weapons, camos
 
 *   Its primary focus is on security, anti-cheat, bug fixes, and quality-of-life improvements for multiplayer.
 *   Adding unlock tools is considered outside the scope and philosophy of the project.
-*   Using *external* tools like MXT for unlocking items while running Clean Ops may cause conflicts or crashes (see FAQ #14) and has led to players being added to the Clean Ops blacklist for cheating if aimbot/other cheats were used, even briefly.
+*   Using *external* tools like MXT for unlocking items while running Clean Ops may cause conflicts or crashes (see [FAQ #14](https://github.com/notnightwolf/cleanopsT7/wiki/Frequently-Asked-Questions#14-is-clean-ops-compatible-with-other-modstools-mxt-t7patch)) and has led to players being added to the Clean Ops blacklist for cheating if aimbot/other cheats were used, even briefly.
 
 While we have mentioned potentially considering such features far in the future, it is not a current priority. If you received free Black Market packs upon first launching Clean Ops, this was likely an unintended side effect of the DLC spoofing feature (used for FPS fixes) interacting with how the game grants promotional items, not an intentional unlock feature.
 
@@ -312,11 +304,10 @@ If Clean Ops prevents you from playing multiplayer and displays a message indica
 
 *   **Cheating:** The primary reason is being caught cheating in a multiplayer match (aimbot, wallhack, spinbot, godmode, etc.) and subsequently reported via the Clean Ops UI and verified by the team.
 *   **Malicious Actions:** Repeatedly crashing/kicking other players using exploits can also lead to a ban.
-*   **False Positive (Very Rare):** In extremely rare cases, a mistake might occur.
 
 **How to Appeal:**
 
-1.  Go to the #support channel on the Clean Ops Discord server.
+1.  Go to the #support channel on the Clean Ops [Discord Server](https://discord.gg/3hR2ffzhfV).
 2.  Click the dropdown to create a new ticket.
 3.  Select the **"Appeal a Ban"** ticket type.
 4.  Provide your **Steam Profile URL or SteamID64**.
