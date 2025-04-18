@@ -172,7 +172,7 @@ You can change the key used to open/close the Clean Ops menu (default is `Insert
 1.  **Using the In-Game UI (Recommended if possible):**
     *   Open the Clean Ops menu with the current hotkey (default: `Insert`).
     *   Go to the **"Settings"** tab.
-    *   Expand the ["System"](https://github.com/notnightwolf/cleanopsT7/wiki/Full-Explanation-of-the-Ingame-User-Interface#system) submenu.
+    *   Expand the **["System"](https://github.com/notnightwolf/cleanopsT7/wiki/Full-Explanation-of-the-Ingame-User-Interface#system)** submenu.
     *   Find the **"Hotkey Value"** text field.
     *   Click the **"available hotkeys"** button next to it. This opens a Microsoft webpage listing Virtual-Key Codes.
     *   Find the key you want to use on the webpage and copy its **hexadecimal value** (the column starting with `0x..`). For example, F1 is `0x70`.
