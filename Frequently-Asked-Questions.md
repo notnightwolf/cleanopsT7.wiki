@@ -65,7 +65,7 @@ Game crashes can have several causes when using Clean Ops. Here's a troubleshoot
 2. **Discord Rich Presence Issue:** Some users experience crashes related to Discord integration, especially if Discord isn't running or running with different permissions (e.g., as Admin).
 
     *   **Solution 1:** Ensure Discord is running *before* launching Clean Ops.
-    *   **Solution 2 (If game crashes before UI opens):** Close the game. Edit the `config.json` file in the `cleanops` folder. Modify the line to be `"DiscordRichPresence":false`. Save the file and relaunch.
+    *   **Solution 2 (If game crashes before UI opens):** Close the game. Now you can either manually edit the `config.json` file in the cleanops folder by setting `"DiscordRichPresence":false`, or simply replace it with the premade `config.json` [included in the repository](https://github.com/notnightwolf/cleanopsT7/blob/main/FAQ/config.json) (recommended). Then relaunch the game.
     *   **Solution 3 (If UI opens):** Open the Clean Ops menu (Insert), go to Settings -> [Discord](https://github.com/notnightwolf/cleanopsT7/wiki/Full-Explanation-of-the-Ingame-User-Interface#discord), and uncheck "Discord Rich Presence".
 
 3. **Mod/Tool Conflict:** Clean Ops conflicts with the original t7patch and potentially other mods/tools that modify game functions (like MXT). Running multiple can cause crashes.
