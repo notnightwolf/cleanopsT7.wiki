@@ -20,7 +20,7 @@ These actions, while safe in this context, are sometimes used by actual malware,
 4.  **Check Quarantine:** If the file disappears, check your antivirus quarantine section and restore the file, marking it as safe.
 5.  **Wait:** Sometimes, after an update, it takes a few days for Windows Defender to recognize the new file as safe after being submitted for analysis.
 
-## 2. How do I open the Clean Ops menu?
+## 2. How do I open or close the Clean Ops menu?
 
 **Answer:**
 
