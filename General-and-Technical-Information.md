@@ -15,6 +15,8 @@ The CleanOps T7 Patch was created to enable everyone to safely play *Call of Dut
 - Minimizes the risk of DoS attacks or other network-based exploits.
 > You will need to have your [Protections](https://github.com/notnightwolf/cleanopsT7/wiki/Full-Explanation-of-the-Ingame-User-Interface#protections) Settings set to either **"Friends Only"** or **"Everyone"** for your friends to be able to join your party, as the game requires the real IP address for this action. You can switch that back to your previous Setting once you reach your desired Party Size.
 
+> Although when **Advanced IP-Spoofing** is enabled, partying up with other players does not work.
+
 #### **Exploit Patching**
 - Addresses many well-known exploits, including those used to crash or kick players, or gain unfair advantages during gameplay.
 - Enhances the overall stability and security of the game.
@@ -57,4 +59,4 @@ While the patch is designed to enhance your experience, there are a few things t
 The patch is designed to prevent individual users from abusing any features or exploits. All actions—like kicking cheaters—are handled through a secure database. This ensures that no single player can weaponize the patch to target others unfairly.
 
 ## Privacy
-- CleanOps T7 does not collect any user-specific information besides the user's SteamID64 collected from reports.
+- CleanOps T7 does not collect any user-specific information besides the user's SteamID64.
