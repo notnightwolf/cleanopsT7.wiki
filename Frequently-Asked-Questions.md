@@ -30,6 +30,7 @@ If that doesn't work:
 
 1.  **Check Injection:** First, ensure Clean Ops injected correctly. Look for the "Clean Ops T7" text in the top-right corner of your main menu screen. If it's not there, Clean Ops didn't load properly (see [FAQ #1](https://github.com/notnightwolf/cleanopsT7/wiki/Frequently-Asked-Questions#1-why-does-my-antivirus-flag-clean-ops-as-a-threat) about antivirus or [FAQ #9](https://github.com/notnightwolf/cleanopsT7/wiki/Frequently-Asked-Questions#9-clean-ops-doesnt-inject--menu-doesnt-appear--no-clean-ops-t7-text) about skipped intro).
 2.  **60% / Small Keyboards:** If you have a keyboard without a dedicated `Insert` key (like many 60% keyboards), you might need to use a function key combination (e.g., `Fn` + another key like `[` or `]`, check your keyboard manual) or change the hotkey [FAQ 8#](https://github.com/notnightwolf/cleanopsT7/wiki/Frequently-Asked-Questions#8-how-do-i-change-the-hotkey-for-the-menu).
+
 ## 3. How do I report a cheater?
 
 **Answer:**
@@ -52,7 +53,24 @@ The **mandatory** and preferred way to report a suspected cheater is through the
 
 **Note:** Reporting players for reasons other than cheating (e.g., toxic behavior, using specific weapons/perks) will not result in action. Reporting the same player multiple times in quick succession is unnecessary.
 
-## 4. Why does my Game crash when launching / injecting / loading map / using UI?
+## 4. What is Clean Ops' policy on modded classes, glitches, and toxic behavior?
+
+**Answer:**
+
+To maintain a fair and functional environment, Clean Ops enforces rules based on whether an action provides a clear, game-breaking advantage or requires external cheat software. The goal is to stop game-breaking cheats, not to police individual playstyles.
+
+**Bannable Offenses (Cheating):** These actions will result in a user being added to the blacklist.
+*   Using external cheat software (e.g., Aimbot, Wallhacks, Spinbot, No Recoil).
+*   Using game-breaking exploits like God Mode classes.
+*   Maliciously and repeatedly crashing servers or kicking other players using exploits.
+
+**Non-Bannable Behavior (Discouraged but "Allowed"):** These actions are part of the game's mechanics or are long-standing glitches that do not require external cheat engines. While they can be frustrating, they are not grounds for a Clean Ops ban. <sub>If Treayarch never banned anyone because of these, Clean Ops won't either</sub>
+*   **Modded Classes (Pick-10 Glitch):** Using the in-game glitch to have more than 10 items in a class. This has existed since the game's launch and was never patched by the developers.
+*   **Toxic Behavior:** Trash-talking, insults in game chat, camping, or using "annoying" weapons (e.g., Brecci, Olympia, P-06).
+
+If you encounter toxic behavior, the best course of action is to mute the player in-game or find a different server using the Server Browser.
+
+## 5. Why does my Game crash when launching / injecting / loading map / using UI?
 
 **Answer:**
 
@@ -67,6 +85,7 @@ Game crashes can have several causes when using Clean Ops. Here's a troubleshoot
     *   **Solution 1:** Ensure Discord is running *before* launching Clean Ops.
     *   **Solution 2 (If game crashes before UI opens):** Close the game. Now you can either manually edit the `config.json` file in the cleanops folder by setting `"DiscordRichPresence":false`, or simply replace it with the premade `config.json` [included in the repository](https://github.com/notnightwolf/cleanopsT7/blob/main/FAQ/config.json) (recommended). Then relaunch the game.
     *   **Solution 3 (If UI opens):** Open the Clean Ops menu (Insert), go to Settings -> [Discord](https://github.com/notnightwolf/cleanopsT7/wiki/Full-Explanation-of-the-Ingame-User-Interface#discord), and uncheck "Discord Rich Presence".
+    *   **Solution 4 (If none of the Above works):** Try disabling the Discord Overlay.
 
 3. **Mod/Tool Conflict:** Clean Ops conflicts with the original t7patch and potentially other mods/tools that modify game functions (like MXT). Running multiple can cause crashes.
 
@@ -83,7 +102,7 @@ Game crashes can have several causes when using Clean Ops. Here's a troubleshoot
 
 **Important:** Always ensure you're running the latest version of the Clean Ops launcher (`cleanopsT7.exe`) downloaded from the official GitHub releases.
 
-## 5. Why does the Launcher fail to download cleanops.dll / Stuck downloading?
+## 6. Why does the Launcher fail to download cleanops.dll / Stuck downloading?
 
 **Answer:**
 
@@ -115,7 +134,7 @@ This error message appears in the console window when launching `cleanopsT7.exe`
 4.  Temporarily disable VPN/Firewall for testing.
 5.  Restart your PC (this has surprisingly fixed download/injection issues for some users).
 
-## 6. What can I do if I get the Error verifying SteamID64?
+## 7. What can I do if I get the Error verifying SteamID64?
 
 **Answer:**
 
@@ -131,7 +150,7 @@ This error typically occurs shortly after launching the game with Clean Ops and 
 
     *   **Solution:** Restarting your PC can often resolve temporary glitches with the Steam client or related processes.
 
-## 7. Why am I getting kicked / disconnected from servers?
+## 8. Why am I getting kicked / disconnected from servers?
 
 **Answer:**
 
@@ -163,7 +182,7 @@ Getting kicked or disconnected can happen for several reasons:
 
 If you suspect a specific player is repeatedly kicking you unfairly, reporting them *may* eventually lead to them being blacklisted if they are also found to be cheating, but Clean Ops cannot directly stop all kick methods.
 
-## 8. How do I change the hotkey for the menu?
+## 9. How do I change the hotkey for the menu?
 
 **Answer:**
 
@@ -189,7 +208,7 @@ You can change the key used to open/close the Clean Ops menu (default is `Insert
     *   Save the `config.json` file.
     *   Relaunch the game using the Clean Ops launcher. The new key should now work.
 
-## 9. Clean Ops doesn't inject / Menu doesn't appear / No "Clean Ops T7" text
+## 10. Clean Ops doesn't inject / Menu doesn't appear / No "Clean Ops T7" text
 
 **Answer:**
 
@@ -217,7 +236,7 @@ If you launch the game using `cleanopsT7.exe` but the "Clean Ops T7" text doesn'
 
 Verify the "Clean Ops T7" text appears in the top-right corner as confirmation of successful injection.
 
-## 10. Clean Ops causes FPS drops or stuttering
+## 11. Clean Ops causes FPS drops or stuttering
 
 **Answer:**
 
@@ -243,7 +262,7 @@ Clean Ops includes a fix specifically designed to *improve* FPS by disabling con
 
 If performance is significantly worse *only* with Clean Ops compared to vanilla BO3 on capable hardware, consider creating a support ticket with your PC specs and details about when the stuttering occurs.
 
-## 11. How does Clean Ops detect/kick cheaters? / How is this different from t7patch?
+## 12. How does Clean Ops detect/kick cheaters? / How is this different from t7patch?
 
 **Answer:**
 
@@ -260,17 +279,29 @@ Clean Ops identifies and removes cheaters based on a **manually curated database
 *   Clean Ops T7 includes *all* the essential security and bug fixes **PLUS** the automatic cheater removal feature based on its blacklist database, the server browser, the reporting system, and other quality-of-life features.
 *   Because Clean Ops replaces t7patch's features, they are **not compatible** and should not be run together. Clean Ops is intended as a complete replacement, especially for multiplayer.
 
-## 12. Why can my friends not join my party?
+## 13. Why can my friends not join my party, or why can't we stay in a party??
 
-**Answer:**
+**1st Answer:**
 
 This issue is typically related to the **IP-Spoofing** feature in Clean Ops, which is designed to protect your real IP address. Black Ops 3 requires players' real IP addresses to establish direct connections for party invites/joins in the main multiplayer menu.
 
-**Solution:**
+**Symptom:** You cannot invite friends, or they cannot join you.
 
-*   Temporarily change the "**Networking Protection** setting (Settings -> [Protections](https://github.com/notnightwolf/cleanopsT7/wiki/Full-Explanation-of-the-Ingame-User-Interface#protections)) to "Friends Only" or "Everyone" but this partially defeats the purpose of IP spoofing while the setting is active. Remember to set it back to your preferred protection level afterwards.
+- **Solution:**
 
-## 13. Does Clean Ops unlock items / camos / levels?
+  *   Temporarily change the "**Networking Protection** setting (Settings -> [Protections](https://github.com/notnightwolf/cleanopsT7/wiki/Full-Explanation-of-the-Ingame-User-Interface#protections)) to "Friends Only" or "Everyone" but this partially defeats the purpose of IP spoofing while the setting is active. Remember to set it back to your preferred protection level afterwards.
+
+**Symptom:** You cannot join a public match as a party.
+
+- **Solution:**
+
+  *   The **"Advanced IP-Spoofing"** feature, while providing extra security, is known to prevent parties from joining a public match together. In the Clean Ops menu, go to [`Settings` -> `Protections`](https://github.com/notnightwolf/cleanopsT7/wiki/Full-Explanation-of-the-Ingame-User-Interface#protections) and **uncheck** this option.
+
+**2nd Answer:**
+
+  * **NAT Type Mismatch:** If problems persist, it could be a NAT Type mismatch. All players should ideally have an "Open" NAT type. This may require configuring port forwarding on your router. You can find the specific ports on the [Activision Support Page](https://support.activision.com/uk/en/articles/ports-used-for-call-of-duty-games).
+
+## 14. Does Clean Ops unlock items / camos / levels?
 
 **Answer:**
 
@@ -282,7 +313,7 @@ No, Clean Ops T7 **does not** include an "Unlock All" feature for weapons, camos
 
 While we have mentioned potentially considering such features far in the future, it is not a current priority. If you received free Black Market packs upon first launching Clean Ops, this was likely an unintended side effect of the DLC spoofing feature (used for FPS fixes) interacting with how the game grants promotional items, not an intentional unlock feature.
 
-## 14. Is Clean Ops compatible with other mods/tools (MXT, t7patch)?
+## 15. Is Clean Ops compatible with other mods/tools (MXT, t7patch)?
 
 **Answer:**
 
@@ -294,7 +325,7 @@ Clean Ops T7 is generally **not compatible** with other mods or tools that modif
 
 **Recommendation:** For the best stability and intended functionality, run Clean Ops T7 standalone without other DLLs, injectors, or major game modification mods active.
 
-## 15. How do I appeal a ban? / Why was I banned?
+## 16. How do I appeal a ban? / Why was I banned?
 
 **Answer:**
 
