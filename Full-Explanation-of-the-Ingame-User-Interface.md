@@ -33,13 +33,26 @@ At the top of this window, you will see the **in-game username** and **Steam use
 * **"View Steam Profile"**  
   * Opens the player’s Steam profile in the Steam Overlay.
 * **"Report"**  
-  * When clicked, the patch will send information about the reported player to allow us to verify potential cheating and take action if necessary. <sub>Please only report players for cheating; we will not take action for any other reason. Reporting **Once** is enough.</sub>
+  * When clicked, a [Quickselect Window](https://github.com/notnightwolf/cleanopsT7/wiki/Full-Explanation-of-the-Ingame-User-Interface#quickselect-window) appears.
+
+## Quickselect Window
+
+![Player Tab - Player Settigns Window - Report Window](https://github.com/user-attachments/assets/9e73e80d-5231-4a78-b589-8bd13d708117)
+
+This window, provides a list of common cheating behaviors to report. You can select one or more options using checkboxes:
+
+  * **"Aimhacks"**
+  * **"Wallhacks"**
+  * **"Exploiting"**
+  * **"Godmode"**
+
+After selecting the relevant options, you can click **"Submit"** to send the report or **"Cancel"** to close the window without reporting. The patch will send information about the reported player to allow us to verify potential cheating and take action if necessary. <sub>Please only report players for these reasons; we will not take action for any other reason. Reporting **Once** is enough.</sub>
 
 # "Servers" - Tab
 
 When selected, this opens the **"Servers"** tab.
 
-![Server Tab](https://github.com/user-attachments/assets/85f0240c-306a-4a2a-aca5-dc3b7d30693c)
+![Server Tab](https://github.com/user-attachments/assets/927a4372-5dea-4ba2-bc3a-83e639c8af06)
 
 Here, you can see a list of servers that currently have players connected, sorted from top to bottom by playercount. If you are connected to a server, that row will be highlighted.
 
@@ -55,7 +68,7 @@ This list is divided into three columns:
 
 When clicked, a small **Server Info** window appears.
 
-![Server Tab + Server Info Window](https://github.com/user-attachments/assets/62e38e8f-bc58-4e45-8bcc-cb755be7587a)
+![Server Tab + Server Info Window](https://github.com/user-attachments/assets/22c60f8a-bce0-48de-b784-767de628bf14)
 
 In this window, you will see more detailed information about the server's location. The clickable **"Join Server"** button allows you to join any server you select in the server browser.
 
@@ -63,7 +76,7 @@ In this window, you will see more detailed information about the server's locati
 
 Above the list on the left side, there is a clickable dropdown menu that allows you to filter for a specific region if needed.
 
-![Server Tab - Region Dropdown](https://github.com/user-attachments/assets/497c2c8c-d562-4597-971c-a3a10261a823)
+![Server Tab - Region Dropdown](https://github.com/user-attachments/assets/ffad868d-e387-4a52-b1b6-bd73695daaa1)
 
 To the right, it displays the current number of servers found by the patch. Servers without connected players will not appear in the server browser.
 
@@ -200,7 +213,7 @@ You can selectively enable or disable these toast notifications by checking/unch
 
 The **"Protections"** submenu allows you to toggle on or off certain types of Protections.
 
-![Settings - Protections](https://github.com/user-attachments/assets/5086ae71-0c4f-4a63-b915-9f1ce75b4363)
+![Settings - Protections](https://github.com/user-attachments/assets/77cc6a39-f8a8-4669-ae82-e2af2852f4c7)
 
 * **"Networking"**
   * Decide who can request your ingame Information. Protects you from just anyone trying to join your Party, tracking your online Status or possibly trying to harm you.
@@ -208,9 +221,13 @@ The **"Protections"** submenu allows you to toggle on or off certain types of Pr
 * **"Voice Chat"**
   * Decide who you can hear on voicechat. (personal preference)
 
-For every one of these options you can choose to allow "Everyone", "Friends Only" _(Steam Friends)_ or simply "None", inside each dropdown menu.
+For these two options you can choose to allow "Everyone", "Friends Only" _(Steam Friends)_ or simply "None", inside each dropdown menu.
 
-![Settings - Protections - Select](https://github.com/user-attachments/assets/7aa30643-6ed0-4f40-a643-50323e3ce163)
+![Settings - Protections - Select](https://github.com/user-attachments/assets/9711392e-a93a-420f-ad67-54e71d6600c8)
+
+* **"Advanced IP-Spoofing"**
+
+  * This checkbox enables advanced IP spoofing protection, which helps mask your IP address from players with specific tools, adding an extra layer of privacy and security. <sub>Although when enabled, partying up with other players does not work.</sub>
 
 ## "Discord"
 
@@ -224,10 +241,13 @@ You can choose to disable the "Discord Rich Presence" with the Checkbox and you 
 
 This submenu provides Cleanops-related options.
 
-![Settings - System](https://github.com/user-attachments/assets/05b967c2-e2fe-472f-a94e-3b82292ff0d3)
+![Settings - System](https://github.com/user-attachments/assets/c689c3b8-48f5-4c07-acee-d7eb6ca1d079)
 
 * **"Open UI on Startup"** – Checkbox
   * Determines whether the Cleanops User Interface should automatically open when the game starts. If enabled, the UI will appear right after the Intro Animation.
+
+* **"Disable Disconnect Key - F2"**
+  * This option disables the "F2" key from acting as a disconnect key. This would prevent accidental disconnections during gameplay.
 
 * **"Hotkey Value"** – Textfield
   * Allows you to change the hotkey that opens the Cleanops User Interface.
@@ -242,6 +262,6 @@ This submenu provides Cleanops-related options.
 
 When selected, this openes the **"Logs"** - tab.
 
-![Logs](https://github.com/user-attachments/assets/50db2336-8bea-41ea-9c27-b0f4ecebaf83)
+![Logs](https://github.com/user-attachments/assets/89b3bf20-4e35-46ab-b506-e64aeb3b66fa)
 
-Here you will be able to see a record of previous events, this may be helpful to identify any issues you are experiencing. These Logs get saved to the cleanops\logs folder inside your game directory.
+Here you will be able to see a record of previous events and Chatlogs, this may be helpful to identify any issues you are experiencing. These Logs get saved to the cleanops\logs folder inside your game directory.
