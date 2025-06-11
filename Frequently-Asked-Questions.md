@@ -41,7 +41,7 @@ The **mandatory** and preferred way to report a suspected cheater is through the
 2.  Navigate to the **"Players"** tab.
 3.  Find the player you suspect of cheating in the list.
 4.  Click the **user icon** (inside the wrench icon Column) next to their name.
-5.  In the [`window`](https://github.com/notnightwolf/cleanopsT7/wiki/Full-Explanation-of-the-Ingame-User-Interface#user-icon) that pops up, click the **"Report"** button.
+5.  In the [window](https://github.com/notnightwolf/cleanopsT7/wiki/Full-Explanation-of-the-Ingame-User-Interface#user-icon) that pops up, click the **"Report"** button.
 
 **Why is this important?**
 *   Reporting this way sends crucial information about the current game session, the reported player's verified SteamID64, and your SteamID64 directly to the Clean Ops team.
@@ -84,7 +84,7 @@ Game crashes can have several causes when using Clean Ops. Here's a troubleshoot
 
     *   **Solution 1:** Ensure Discord is running *before* launching Clean Ops.
     *   **Solution 2 (If game crashes before UI opens):** Close the game. Now you can either manually edit the `config.json` file in the cleanops folder by setting `"DiscordRichPresence":false`, or simply replace it with the premade `config.json` [included in the repository](https://github.com/notnightwolf/cleanopsT7/blob/main/FAQ/config.json) (recommended). Then relaunch the game.
-    *   **Solution 3 (If UI opens):** Open the Clean Ops menu (Insert), go to [`Settings -> [Discord`](https://github.com/notnightwolf/cleanopsT7/wiki/Full-Explanation-of-the-Ingame-User-Interface#discord), and uncheck "Discord Rich Presence".
+    *   **Solution 3 (If UI opens):** Open the Clean Ops menu (Insert), go to [Settings -> Discord](https://github.com/notnightwolf/cleanopsT7/wiki/Full-Explanation-of-the-Ingame-User-Interface#discord), and uncheck "Discord Rich Presence".
     *   **Solution 4 (If none of the Above works):** Try disabling the Discord Overlay.
 
 3. **Mod/Tool Conflict:** Clean Ops conflicts with the original t7patch and potentially other mods/tools that modify game functions (like MXT). Running multiple can cause crashes.
@@ -176,7 +176,7 @@ Getting kicked or disconnected can happen for several reasons:
 
     *   **Solution:** If it persists, open a support ticket on our [Discord Server](https://discord.gg/3hR2ffzhfV) with details.
 
-6.  **Kicked for DLC Map (If Spoofing DLC):** If you enabled "Spoof DLC" in Clean Ops settings ([`Tools -> [Spoofing`](https://github.com/notnightwolf/cleanopsT7/wiki/Full-Explanation-of-the-Ingame-User-Interface#spoofing)) but don't actually own the DLC files, you will be kicked when a DLC map loads.
+6.  **Kicked for DLC Map (If Spoofing DLC):** If you enabled "Spoof DLC" in Clean Ops settings ([Tools -> Spoofing](https://github.com/notnightwolf/cleanopsT7/wiki/Full-Explanation-of-the-Ingame-User-Interface#spoofing)) but don't actually own the DLC files, you will be kicked when a DLC map loads.
 
     *   **Solution:** Disable "Spoof DLC" if you don't have the map files, or acquire the necessary files (Clean Ops does not provide these).
 
@@ -191,7 +191,7 @@ You can change the key used to open/close the Clean Ops menu (default is `Insert
 1.  **Using the In-Game UI (Recommended if possible):**
     *   Open the Clean Ops menu with the current hotkey (default: `Insert`).
     *   Go to the **"Settings"** tab.
-    *   Expand the **[`"System"`](https://github.com/notnightwolf/cleanopsT7/wiki/Full-Explanation-of-the-Ingame-User-Interface#system)** submenu.
+    *   Expand the **["System"](https://github.com/notnightwolf/cleanopsT7/wiki/Full-Explanation-of-the-Ingame-User-Interface#system)** submenu.
     *   Find the **"Hotkey Value"** text field.
     *   Click the **"available hotkeys"** button next to it. This opens a Microsoft webpage listing Virtual-Key Codes.
     *   Find the key you want to use on the webpage and copy its **hexadecimal value** (the column starting with `0x..`). For example, F1 is `0x70`.
@@ -289,13 +289,13 @@ This issue is typically related to the **IP-Spoofing** feature in Clean Ops, whi
 
 - **Solution:**
 
-  *   Temporarily change the **"Networking Protection"** setting ([`Settings` -> `Protections`](https://github.com/notnightwolf/cleanopsT7/wiki/Full-Explanation-of-the-Ingame-User-Interface#protections)) to "Friends Only" or "Everyone" but this partially defeats the purpose of IP spoofing while the setting is active. Remember to set it back to your preferred protection level afterwards.
+  *   Temporarily change the **"Networking Protection"** setting ([Settings -> Protections](https://github.com/notnightwolf/cleanopsT7/wiki/Full-Explanation-of-the-Ingame-User-Interface#protections)) to "Friends Only" or "Everyone" but this partially defeats the purpose of IP spoofing while the setting is active. Remember to set it back to your preferred protection level afterwards.
 
 **Symptom:** You cannot join a public match as a party.
 
 - **Solution:**
 
-  *   The **"Advanced IP-Spoofing"** feature, while providing extra security, is known to prevent parties from joining a public match together. In the Clean Ops menu, go to [`Settings` -> `Protections`](https://github.com/notnightwolf/cleanopsT7/wiki/Full-Explanation-of-the-Ingame-User-Interface#protections) and **uncheck** this option.
+  *   The **"Advanced IP-Spoofing"** feature, while providing extra security, is known to prevent parties from joining a public match together. In the Clean Ops menu, go to [Settings -> Protections](https://github.com/notnightwolf/cleanopsT7/wiki/Full-Explanation-of-the-Ingame-User-Interface#protections) and **uncheck** this option.
 
 **2nd Answer:**
 
