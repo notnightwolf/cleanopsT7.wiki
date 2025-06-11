@@ -129,7 +129,7 @@ This error message appears in the console window when launching `cleanopsT7.exe`
 **Troubleshooting Steps:**
 
 1.  Ensure `cleanopsT7.exe` is in the main Black Ops 3 directory (not inside the `cleanops` subfolder).
-2.  Check your antivirus quarantine and add necessary exclusions [(FAQ #1)](https://github.com/notnightwolf/cleanopsT7/wiki/Frequently-Asked-Questions#1-why-does-my-antivirus-flag-clean-ops-as-a-threat).
+2.  Check your antivirus quarantine and add necessary exclusions ([FAQ #1](https://github.com/notnightwolf/cleanopsT7/wiki/Frequently-Asked-Questions#1-why-does-my-antivirus-flag-clean-ops-as-a-threat)).
 3.  Try running `cleanopsT7.exe` as Administrator.
 4.  Temporarily disable VPN/Firewall for testing.
 5.  Restart your PC (this has surprisingly fixed download/injection issues for some users).
