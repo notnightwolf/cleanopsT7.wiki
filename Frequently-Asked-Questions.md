@@ -305,13 +305,16 @@ This issue is typically related to the **IP-Spoofing** feature in Clean Ops, whi
 
 **Answer:**
 
-No, Clean Ops T7 **does not** include an "Unlock All" feature for weapons, camos, specialist gear, levels, Black Market items, etc.
+Clean Ops T7 **partially** addresses item unlocks, but it's not a comprehensive "Unlock All" feature for everything.
 
-*   Its primary focus is on security, anti-cheat, bug fixes, and quality-of-life improvements for multiplayer.
-*   Adding unlock tools is considered outside the scope and philosophy of the project.
-*   Using *external* tools like MXT for unlocking items while running Clean Ops may cause conflicts or crashes (see [FAQ #15](https://github.com/notnightwolf/cleanopsT7/wiki/Frequently-Asked-Questions#15-is-clean-ops-compatible-with-other-modstools-mxt-t7patch)) and has led to players being added to the Clean Ops blacklist for cheating if aimbot/other cheats were used, even briefly.
+*   It **does not** include a general "Unlock All" for weapons, camos, specialist gear, or player levels. Its primary focus remains on security, anti-cheat, bug fixes, and general quality-of-life improvements for multiplayer. Adding a *broad* unlock tool is considered outside the scope and philosophy of the project.
 
-While we have mentioned potentially considering such features far in the future, it is not a current priority. If you received free Black Market packs upon first launching Clean Ops, this was likely an unintended side effect of the DLC spoofing feature (used for FPS fixes) interacting with how the game grants promotional items, not an intentional unlock feature.
+**However, we have recently enabled Black Market spoofing.** This feature *temporarily unlocks all Black Market items* for as long as Clean Ops is running. This change was specifically implemented to prevent players from resorting to external cheat software to achieve this particular type of unlock.
+*   You can enable or disable this feature via a checkbox found under **[Tools -> Spoofing](https://github.com/notnightwolf/cleanopsT7/wiki/Full-Explanation-of-the-Ingame-User-Interface#spoofing)** in the Clean Ops in-game menu.
+
+Using *other external* tools like MXT for unlocking items (beyond the Black Market items Clean Ops provides) while running Clean Ops may still cause conflicts or crashes (see [FAQ #15](https://github.com/notnightwolf/cleanopsT7/wiki/Frequently-Asked-Questions#15-is-clean-ops-compatible-with-other-modstools-mxt-t7patch)) and has led to players being added to the Clean Ops blacklist for cheating if aimbot/other cheats were used, even briefly.
+
+The previous instances of players receiving free Black Market packs upon first launching Clean Ops were indeed an unintended side effect of the DLC spoofing feature interacting with how the game grants promotional items. The current Black Market spoofing is an intentional, temporary unlock feature.
 
 ## 15. Is Clean Ops compatible with other mods/tools (MXT, t7patch)?
 
