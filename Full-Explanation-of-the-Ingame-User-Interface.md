@@ -82,19 +82,15 @@ To the right, it displays the current number of servers found by the patch. Serv
 
 # "Tools" - Tab
 
-When selected, this opens the **"Tools"** tab, which contains five expandable submenus.
+When selected, this opens the **"Tools"** tab, which contains four expandable submenus.
 
-![Tools](https://github.com/user-attachments/assets/ec6bd373-8c91-40f4-a25b-f3144d803da8)
+![Tools](https://github.com/user-attachments/assets/56b95c96-d783-459e-bc5a-99ed963f0162)
 
-## **Host Only / Voting**
+## **"Host Only"**
 
-The first two submenus provide several game options.
+This Submenu contains options that are only available when you are the host of a game. You can only host games in **Custom Games**, **Story Mode**, or **Zombies Mode**.
 
-![Tools - Game + Voting](https://github.com/user-attachments/assets/afbc3104-378d-47db-be9f-933f6c8bce38)
-
-### "Host Only"
-
-This menu contains options that are only available when you are the host of a game. You can only host games in **Custom Games**, **Story Mode**, or **Zombies Mode**.
+![Tools - Host Only](https://github.com/user-attachments/assets/1f142d54-dc8f-4641-9344-aec16ece8edb)
 
 Here, you can select from different **Game Modes** and **Maps** using dropdown menus. Once you’ve made your selection, click the **arrow icon** next to the dropdown to confirm your choice.
 
@@ -109,17 +105,11 @@ Below these dropdown menus, you will find several buttons:
 * **"Fast Restart"**  
   * Instantly restarts the current game session without reloading assets.
 
-### "Voting"
-
-This submenu provides the ability to start a majority vote on **Maps** and **Game Modes**. Here, you can select from different Game Modes and Maps using dropdown menus. Once you’ve made your selection, click **"vote"** next to the dropdown to confirm your choice.
-
-* Initiates an ingame voting function. This only works when a majority of players in the lobby can vote (requires an ingame menu like cleanopsT7). <sub>Note: This action will be announced on the server along with your ingame name, potentially making you a target for malicious behavior from other players.</sub>
-
 ## "Spoofing"
 
-The third submenu, **"Spoofing"**, lets you edit your in-game **Clan Tag** and **Username**.
+This Submenu lets you edit your in-game **Clan Tag** and **Username**.
 
-![Tools - Spoofing](https://github.com/user-attachments/assets/b18ec865-e8af-409d-89e7-0390dfcee11a)
+![Tools - Spoofing](https://github.com/user-attachments/assets/0d6fced4-3308-4562-a435-6334ad092709)
 
 Simply enter a custom **Clan Tag** or **Username** of your choice. Once you’ve made your selection, click the **arrow icon** next to the dropdown to confirm your choice. When you restart your game with the patch, the last Name and Clan Tag you entered here will automatically be reused.
 
@@ -127,19 +117,22 @@ Simply enter a custom **Clan Tag** or **Username** of your choice. Once you’ve
 * **"Spoof DLC"**
   * This Checkbox, will allow you to play DLC Maps in Private Games, if either you or another Cleanops User is Host. This only works if you have the Files for the ingame selected Map. <sub>Note: We will not provide any Files in any way - ever.</sub>
 
+* **"Spoof Black Market"**
+  * This Checkbox, temporarily unlocks all Black Market items for as long as Clean Ops is running or until it's been disabled.
+
 ## "Theater"
 
 This Submenu only provides a Single textfield.
 
-![Tools - Theater](https://github.com/user-attachments/assets/4a195da2-1dfb-4603-9f5c-376e236e471b)
+![Tools - Theater](https://github.com/user-attachments/assets/83f80124-9143-48a7-a0ed-61debe274e4f)
 
 You can enter any Users SteamID64 to view their recent games in Theater mode. Simply enter an ID, click the Arrow to the right of the textfield to confirm. Then Navigate to the Theater mode in Black ops 3 and Select a Match of your choice. <sub>This Feature is mainly used by Cleanops-Admins to process User-Reports.</sub>
 
 ## Troubleshooting
 
-The **"Troubleshooting"** submenu is designed to help you quickly recover from certain in-game issues, such as being stuck in a loading screen or experiencing a bluescreen.
+The **"Troubleshooting"** Submenu is designed to help you quickly recover from certain in-game issues, such as being stuck in a loading screen, experiencing a bluescreen or frequent Disconnects.
 
-![Tools - Troubleshooting](https://github.com/user-attachments/assets/8dc06083-665c-4ae4-8311-91249ff7c434)
+![Tools - Troubleshooting](https://github.com/user-attachments/assets/48c19dc1-65f3-40c1-a288-ef35c53377b7)
 
 It includes two simple but effective tools:
 
@@ -148,6 +141,11 @@ It includes two simple but effective tools:
 
 * **"Reload Lobby"**
   * Reloads your current lobby state. This can help if the game fails to transition properly between menus or gets stuck after matchmaking.
+
+* **"Loop Join"** 
+  * This  feature makes it significantly harder to be kicked out of a running multiplayer match.
+
+  > **⚠ Important: Loop Join should only be enabled in rare cases where you are experiencing frequent disconnects.** When activated, no other players can connect to your session.
 
 <sub>These tools are intended to provide quick, non-invasive recovery options without needing to restart the entire game.</sub>
 
@@ -241,7 +239,7 @@ You can choose to disable the "Discord Rich Presence" with the Checkbox and you 
 
 This submenu provides Cleanops-related options.
 
-![Settings - System](https://github.com/user-attachments/assets/c689c3b8-48f5-4c07-acee-d7eb6ca1d079)
+![Settings - System](https://github.com/user-attachments/assets/34e14585-9ec2-461f-9c02-d55ae3dd096b)
 
 * **"Open UI on Startup"** – Checkbox
   * Determines whether the Cleanops User Interface should automatically open when the game starts. If enabled, the UI will appear right after the Intro Animation.
@@ -257,6 +255,12 @@ This submenu provides Cleanops-related options.
 * **"Open Directory"**
   * Opens the Cleanops folder inside your **"Call of Duty Black Ops III"** directory.
   * Background images, fonts, and config files are stored here. You can place your own image or font files into the respective **"backgrounds"** and **"fonts"** folders to use them in Cleanops.
+
+* **"Delete Clean Ops"** <sub>Only visible/functional if the `cleanopsT7_updater.exe` is located in your Games Directory.</sub>
+  * Launches the `cleanopsT7_updater.exe` to automatically close the Game and delete the `d3d11.dll`<sub>(Clean Ops)</sub> inside your **"Call of Duty Black Ops III"** directory.
+  * Manual Removal is also possible: While Call of Duty: Black Ops 3 is **not** running, navigate to your game's root directory (e.g., `C:\Program Files (x86)\Steam\steamapps\common\Call of Duty Black Ops III`) and delete the `d3d11.dll` file.
+
+  > Clean Ops Will now not run again after removal of the `d3d11.dll`.
 
 # "Logs" - Tab
 
