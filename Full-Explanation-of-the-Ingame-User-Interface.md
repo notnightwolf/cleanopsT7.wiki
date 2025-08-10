@@ -256,7 +256,7 @@ This submenu provides Cleanops-related options.
   * Opens the Cleanops folder inside your **"Call of Duty Black Ops III"** directory.
   * Background images, fonts, and config files are stored here. You can place your own image or font files into the respective **"backgrounds"** and **"fonts"** folders to use them in Cleanops.
 
-* **"Delete Clean Ops"** <sub>Only visible/functional if the `cleanopsT7_updater.exe` is located in your Games Directory.</sub>
+* **"Delete Clean Ops"** <sub>Only functional if the `cleanopsT7_updater.exe` is located in your Games Directory.</sub>
   * Launches the `cleanopsT7_updater.exe` to automatically close the Game and delete the `d3d11.dll`<sub>(Clean Ops)</sub> inside your **"Call of Duty Black Ops III"** directory.
   * Manual Removal is also possible: While Call of Duty: Black Ops 3 is **not** running, navigate to your game's root directory (e.g., `C:\Program Files (x86)\Steam\steamapps\common\Call of Duty Black Ops III`) and delete the `d3d11.dll` file.
 
