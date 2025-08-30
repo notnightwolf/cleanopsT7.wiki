@@ -6,16 +6,15 @@
 
 **Answer:**
 
-This is a common issue and is a **false positive**. Antivirus programs may flag `cleanopsT7.exe` or `cleanops.dll` because:
-1.  The launcher (`cleanopsT7.exe`) downloads files (`cleanops.dll` and others) and creates folders within your game directory.
-2.  It injects the `cleanops.dll` file into the Black Ops 3 process.
-3.  The `cleanops.dll` itself is obfuscated (intentionally made harder to read) to protect the code from misuse.
+This is a common issue and is a **false positive**. Antivirus programs may flag `cleanopsT7_updater.exe` or `d3d11.dll` because:
+1.  The Updater (`cleanopsT7_updater.exe`) downloads files (`d3d11.dll` and others) and creates folders within your game directory.
+2.  The `d3d11.dll` itself is obfuscated (intentionally made harder to read) to protect the code from misuse.
 These actions, while safe in this context, are sometimes used by actual malware, causing antivirus software to be cautious.
 
 **Solution:**
 
-1.  **Trust the Source:** Ensure you downloaded the cleanopsT7.exe only from the official GitHub releases page.
-2.  **Add Exclusions:** The most reliable solution is to add an exclusion for the `cleanopsT7.exe` file, the `cleanops.dll` file (`Call of Duty Black Ops III\cleanops\cleanops.dll`) in your antivirus settings (Bitdefender, Malwarebytes, Avast, etc.).
+1.  **Trust the Source:** Ensure you downloaded the cleanopsT7_updater.exe only from **our official sites**.
+2.  **Add Exclusions:** The most reliable solution is to add an exclusion for the `cleanopsT7_updater.exe` file, the `d3d11.dll` file (`Call of Duty Black Ops III\cleanops\d3d11.dll`) in your antivirus settings (Bitdefender, Malwarebytes, Avast, etc.).
 3.  **Temporarily Disable AV (Use with Caution):** You can temporarily disable your antivirus to download and run Clean Ops for the first time, then immediately add the exclusions and re-enable it.
 4.  **Check Quarantine:** If the file disappears, check your antivirus quarantine section and restore the file, marking it as safe.
 5.  **Wait:** Sometimes, after an update, it takes a few days for Windows Defender to recognize the new file as safe after being submitted for analysis.
@@ -78,11 +77,11 @@ Game crashes can have several causes when using Clean Ops. Here's a troubleshoot
 
 1. **Corrupted Config File:** A damaged or incorrectly edited `config.json` file can cause crashes, often right after injection.
 
-    *   **Solution:** Close the game. Go to the `Call of Duty Black Ops III\cleanops` folder and delete `config.json`. Relaunch the game via `cleanopsT7.exe`. A new default config file will be generated.
+    *   **Solution:** Close the game. Go to the `Call of Duty Black Ops III\cleanops` folder and delete `config.json`. Relaunch the game via `cleanopsT7_updater.exe`. A new default config file will be generated.
 
 2. **Discord Rich Presence Issue:** Some users experience crashes related to Discord integration, especially if Discord isn't running or running with different permissions (e.g., as Admin).
 
-    *   **Solution 1:** Ensure Discord is running *before* launching Clean Ops.
+    *   **Solution 1:** Ensure Discord is running *before* launching the Game with Clean Ops.
     *   **Solution 2 (If game crashes before UI opens):** Close the game. Now you can either manually edit the `config.json` file in the cleanops folder by setting `"DiscordRichPresence":false`, or simply replace it with the premade `config.json` [included in the repository](https://github.com/notnightwolf/cleanopsT7/blob/main/FAQ/config.json) (recommended). Then relaunch the game.
     *   **Solution 3 (If UI opens):** Open the Clean Ops menu (Insert), go to [Settings -> Discord](https://github.com/notnightwolf/cleanopsT7/wiki/Full-Explanation-of-the-Ingame-User-Interface#discord), and uncheck "Discord Rich Presence".
     *   **Solution 4 (If none of the Above works):** Try disabling the Discord Overlay.
@@ -93,34 +92,33 @@ Game crashes can have several causes when using Clean Ops. Here's a troubleshoot
 
 4. **Clean Ops Bug (Specific Scenarios):**
 
-    *   *Server Browser Crash:* A known issue could cause crashes when interacting heavily with the server browser tab. Try avoiding that tab if crashes persist.
     *   *Rare/Unknown Crashes:* Sometimes crashes occur randomly. A PC restart can occasionally resolve temporary issues. If crashes persist and produce an `exception_*.txt` file in the `cleanops\logs` folder, submit it in a support ticket for investigation.
 
 5. **Corrupted Game Files:** Less common, but BO3 files might be corrupted.
 
     *   **Solution:** Verify the integrity of game files via Steam (Right-click BO3 in Library > Properties > Installed Files > Verify integrity...).
 
-**Important:** Always ensure you're running the latest version of the Clean Ops launcher (`cleanopsT7.exe`) downloaded from the official GitHub releases.
+**Important:** Always ensure you're running the latest version of the Clean Ops Updater (`cleanopsT7_updater.exe`) downloaded from the official GitHub releases.
 
-## 6. Why does the Launcher fail to download cleanops.dll / Stuck downloading?
+## 6. Why does the Updater fail to download d3d11.dll / Stuck downloading?
 
 **Answer:**
 
-This error message appears in the console window when launching `cleanopsT7.exe` and means the launcher could not download the necessary `cleanops.dll` file from GitHub.
+This error message appears in the console window when launching `cleanopsT7_updater.exe` and means the Updater could not download the necessary `d3d11.dll` file from GitHub.
 
 **Causes & Solutions:**
 
 1.  **Antivirus / Firewall Blocking:** Your antivirus (e.g., Bitdefender, Malwarebytes, Avast, etc.) or firewall might be blocking the download connection to GitHub or flagging the download itself.
 
-    *   **Solution:** Check your antivirus/firewall logs. Add an exclusion for `cleanopsT7.exe` and `cleanops.dll` ALSO potentially allow connections to GitHub or temporarily disable the AV/firewall during the first launch to download the files, then add exclusions and re-enable. See [FAQ #1](https://github.com/notnightwolf/cleanopsT7/wiki/Frequently-Asked-Questions#1-why-does-my-antivirus-flag-clean-ops-as-a-threat). For some users a PC restart after adding exclusions will help for it to take effect.
+    *   **Solution:** Check your antivirus/firewall logs. Add an exclusion for `cleanopsT7_updater.exe` and `d3d11.dll` ALSO potentially allow connections to GitHub or temporarily disable the AV/firewall during the first launch to download the files, then add exclusions and re-enable. See [FAQ #1](https://github.com/notnightwolf/cleanopsT7/wiki/Frequently-Asked-Questions#1-why-does-my-antivirus-flag-clean-ops-as-a-threat). For some users a PC restart after adding exclusions will help for it to take effect.
 
 2.  **Network Issues:** A poor internet connection, VPN interference, or specific network settings could block direct downloads from GitHub.
 
     *   **Solution:** Check your internet connection. Temporarily disable your VPN to see if it resolves the issue. Check if any network-level filters might be blocking GitHub downloads.
 
-3.  **Permissions Issue:** The launcher might lack the necessary permissions to write the downloaded file to the `cleanops` folder within the game directory.
+3.  **Permissions Issue:** The Updater might lack the necessary permissions to write the downloaded file to the `cleanops` folder within the game directory.
 
-    *   **Solution:** Try running `cleanopsT7.exe` as an Administrator (Right-click > Run as administrator). This often helps if the game is installed in a protected location like `Program Files`.
+    *   **Solution:** Try running `cleanopsT7_updater.exe` as an Administrator (Right-click > Run as administrator). This often helps if the game is installed in a protected location like `Program Files`.
 
 4.  **Temporary GitHub/Network Outage:** Although rare, the connection might fail due to temporary issues outside your control.
 
@@ -128,9 +126,9 @@ This error message appears in the console window when launching `cleanopsT7.exe`
 
 **Troubleshooting Steps:**
 
-1.  Ensure `cleanopsT7.exe` is in the main Black Ops 3 directory (not inside the `cleanops` subfolder).
+1.  Ensure `cleanopsT7_updater.exe` is in the main Black Ops 3 directory (not inside the `cleanops` subfolder).
 2.  Check your antivirus quarantine and add necessary exclusions ([FAQ #1](https://github.com/notnightwolf/cleanopsT7/wiki/Frequently-Asked-Questions#1-why-does-my-antivirus-flag-clean-ops-as-a-threat)).
-3.  Try running `cleanopsT7.exe` as Administrator.
+3.  Try running `cleanopsT7_updater.exe` as Administrator.
 4.  Temporarily disable VPN/Firewall for testing.
 5.  Restart your PC (this has surprisingly fixed download/injection issues for some users).
 
@@ -206,33 +204,23 @@ You can change the key used to open/close the Clean Ops menu (default is `Insert
     *   Replace the existing hexadecimal value (the part starting with `0x` inside the quotes) with the new hexadecimal value for your desired key from the [Microsoft Virtual-Key Codes page](https://learn.microsoft.com/en-us/windows/win32/inputdev/virtual-key-codes). For example, to set it to F1, change it to `"Hotkey":"0x70"`.
     *   **Ensure you only change the value inside the quotes and keep the `0x` prefix.** Do not enter the key name (like "VK_F1").
     *   Save the `config.json` file.
-    *   Relaunch the game using the Clean Ops launcher. The new key should now work.
+    *   Relaunch the game. The new key should now work.
 
 ## 10. Clean Ops doesn't inject / Menu doesn't appear / No "Clean Ops T7" text
 
 **Answer:**
 
-If you launch the game using `cleanopsT7.exe` but the "Clean Ops T7" text doesn't appear in the top-right corner and pressing `Insert` (or your custom hotkey) does nothing, the `cleanops.dll` likely failed to inject properly.
+If you launch the game but the "Clean Ops T7" text doesn't appear in the top-right corner and pressing `Insert` (or your custom hotkey) does nothing, the `d3d11.dll` likely failed to load properly.
 
 **Causes & Solutions:**
 
-1.  **Intro Animation Skipped/Missing:** Clean Ops injects the DLL *during* the game's initial startup/intro video sequence (Treyarch/Activision logos etc.). If you have renamed or deleted the video files (e.g., `bo3_global_logo_logosequence.mkv` in the `video` folder) to skip the intro, the injection timing will fail.
+1.  **Antivirus Interference:** Your antivirus might be deleting the `d3d11.dll` silently.
 
-    *   **Solution:** Restore the original intro video files. If you deleted them, verify game files via Steam (Right-click BO3 > Properties > Installed Files > Verify integrity...).
+    *   **Solution:** Double-check your antivirus quarantine and ensure `d3d11.dll` and potentially `cleanopsT7_updater.exe` are excluded. See [FAQ #1](https://github.com/notnightwolf/cleanopsT7/wiki/Frequently-Asked-Questions#1-why-does-my-antivirus-flag-clean-ops-as-a-threat).
 
-2.  **Antivirus Interference:** Your antivirus might be blocking the injection process itself or deleting `cleanops.dll` silently.
+2.  **Incomplete/Corrupted Clean Ops Files:** If the `cleanops` folder or its contents are missing or corrupted (e.g., due to failed download or AV action), Clean Ops may not load correctly.
 
-    *   **Solution:** Double-check your antivirus quarantine and ensure `cleanops.dll` and potentially `cleanopsT7.exe` are excluded. See [FAQ #1](https://github.com/notnightwolf/cleanopsT7/wiki/Frequently-Asked-Questions#1-why-does-my-antivirus-flag-clean-ops-as-a-threat).
-
-3.  **Incorrect Launcher Usage:** You must launch the game *using* the `cleanopsT7.exe` file placed in your main Black Ops 3 directory. Launching `BlackOps3.exe` directly or via Steam library will not load Clean Ops. Injecting manually with tools like Process Hacker/System Informer is possible but requires specific timing (during intro) and bypasses the launcher's update checks.
-
-4.  **Incomplete/Corrupted Clean Ops Files:** If the `cleanops` folder or its contents are missing or corrupted (e.g., due to failed download or AV action), injection might fail.
-
-    *   **Solution:** Delete the `cleanops` folder entirely and relaunch using `cleanopsT7.exe` to allow it to redownload necessary files.
-
-5.  **Game/System State:** Rarely, a lingering game process or system state might interfere.
-
-    *   **Solution:** Check Task Manager for any `BlackOps3.exe` or `crashuploader.exe` processes and end them. Try restarting your PC.
+    *   **Solution:** Delete the `cleanops` folder entirely and relaunch using `cleanopsT7_updater.exe` to allow it to redownload necessary files.
 
 Verify the "Clean Ops T7" text appears in the top-right corner as confirmation of successful injection.
 
