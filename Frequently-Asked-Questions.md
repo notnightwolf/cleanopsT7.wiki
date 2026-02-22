@@ -6,15 +6,14 @@
 
 **Answer:**
 
-This is a common issue and is a **false positive**. Antivirus programs may flag `cleanopsT7_updater.exe` or `d3d11.dll` because:
-1.  The Updater (`cleanopsT7_updater.exe`) downloads files (`d3d11.dll` and others) and creates folders within your game directory.
-2.  The `d3d11.dll` itself is obfuscated (intentionally made harder to read) to protect the code from misuse.
-These actions, while safe in this context, are sometimes used by actual malware, causing antivirus software to be cautious.
+This is a common issue and is a **false positive**. Antivirus programs may flag the `d3d11.dll` because the `d3d11.dll` itself is obfuscated (intentionally made harder to read) to protect the code from misuse.
+
+While safe in this context, are sometimes used by actual malware, causing antivirus software to be cautious.
 
 **Solution:**
 
-1.  **Trust the Source:** Ensure you downloaded the cleanopsT7_updater.exe only from **our official sites**.
-2.  **Add Exclusions:** The most reliable solution is to add an exclusion for the `cleanopsT7_updater.exe` file, the `d3d11.dll` file (`Call of Duty Black Ops III\cleanops\d3d11.dll`) in your antivirus settings (Bitdefender, Malwarebytes, Avast, etc.).
+1.  **Trust the Source:** Ensure you downloaded the `d3d11.dll` only from **our official sites**.
+2.  **Add Exclusions:** The most reliable solution is to add an exclusion for the `d3d11.dll` file (`C:\Program Files (x86)\Steam\steamapps\common\Call of Duty Black Ops III\d3d11.dll`) in your antivirus settings (Bitdefender, Malwarebytes, Avast, etc.).
 3.  **Temporarily Disable AV (Use with Caution):** You can temporarily disable your antivirus to download and run Clean Ops for the first time, then immediately add the exclusions and re-enable it.
 4.  **Check Quarantine:** If the file disappears, check your antivirus quarantine section and restore the file, marking it as safe.
 5.  **Wait:** Sometimes, after an update, it takes a few days for Windows Defender to recognize the new file as safe after being submitted for analysis.
@@ -27,8 +26,8 @@ You can access the Ingame User Interface by pressing the **"Insert"** key on you
 
 If that doesn't work:
 
-1.  **Check Injection:** First, ensure Clean Ops injected correctly. Look for the "Clean Ops T7" text in the top-right corner of your main menu screen. If it's not there, Clean Ops didn't load properly (see [FAQ #1](https://github.com/notnightwolf/cleanopsT7/wiki/Frequently-Asked-Questions#1-why-does-my-antivirus-flag-clean-ops-as-a-threat) about antivirus or [FAQ #10](https://github.com/notnightwolf/cleanopsT7/wiki/Frequently-Asked-Questions#10-clean-ops-doesnt-inject--menu-doesnt-appear--no-clean-ops-t7-text) about skipped intro).
-2.  **60% / Small Keyboards:** If you have a keyboard without a dedicated `Insert` key (like many 60% keyboards), you might need to use a function key combination (e.g., `Fn` + another key like `[` or `]`, check your keyboard manual) or change the hotkey [FAQ 9#](https://github.com/notnightwolf/cleanopsT7/wiki/Frequently-Asked-Questions#9-how-do-i-change-the-hotkey-for-the-menu).
+1.  **Check Injection:** First, ensure Clean Ops injected correctly. Look for the "Clean Ops T7" text in the top-right corner of your main menu screen. If it's not there, Clean Ops didn't load properly (see [FAQ #1](https://github.com/notnightwolf/cleanopsT7/wiki/Frequently-Asked-Questions#1-why-does-my-antivirus-flag-clean-ops-as-a-threat) about antivirus or [FAQ #9](https://github.com/notnightwolf/cleanopsT7/wiki/Frequently-Asked-Questions#9-clean-ops-doesnt-inject--menu-doesnt-appear--no-clean-ops-t7-text) about skipped intro).
+2.  **60% / Small Keyboards:** If you have a keyboard without a dedicated `Insert` key (like many 60% keyboards), you might need to use a function key combination (e.g., `Fn` + another key like `[` or `]`, check your keyboard manual) or change the hotkey [FAQ 8#](https://github.com/notnightwolf/cleanopsT7/wiki/Frequently-Asked-Questions#8-how-do-i-change-the-hotkey-for-the-menu).
 
 ## 3. How do I report a cheater?
 
@@ -39,8 +38,8 @@ The **mandatory** and preferred way to report a suspected cheater is through the
 1.  Open the Clean Ops menu (default key: `Insert`).
 2.  Navigate to the **"Players"** tab.
 3.  Find the player you suspect of cheating in the list.
-4.  Click the **user icon** (inside the wrench icon Column) next to their name.
-5.  In the [window](https://github.com/notnightwolf/cleanopsT7/wiki/Full-Explanation-of-the-Ingame-User-Interface#user-icon) that pops up, click the **"Report"** button.
+4.  Click anywhere on a player's row.
+5.  In the [User Settings](https://github.com/notnightwolf/cleanopsT7/wiki/Full-Explanation-of-the-Ingame-User-Interface#user-settings) window that pops up, click the **"Report"** button.
 
 **Why is this important?**
 *   Reporting this way sends crucial information about the current game session, the reported player's verified SteamID64, and your SteamID64 directly to the Clean Ops team.
@@ -77,7 +76,7 @@ Game crashes can have several causes when using Clean Ops. Here's a troubleshoot
 
 1. **Corrupted Config File:** A damaged or incorrectly edited `config.json` file can cause crashes, often right after injection.
 
-    *   **Solution:** Close the game. Go to the `Call of Duty Black Ops III\cleanops` folder and delete `config.json`. Relaunch the game via `cleanopsT7_updater.exe`. A new default config file will be generated.
+    *   **Solution:** Close the game. Go to the `Call of Duty Black Ops III\cleanops` folder, delete `config.json` and relaunch the game. A new default config file will be generated.
 
 2. **Discord Rich Presence Issue:** Some users experience crashes related to Discord integration, especially if Discord isn't running or running with different permissions (e.g., as Admin).
 
@@ -92,47 +91,13 @@ Game crashes can have several causes when using Clean Ops. Here's a troubleshoot
 
 4. **Clean Ops Bug (Specific Scenarios):**
 
-    *   *Rare/Unknown Crashes:* Sometimes crashes occur randomly. A PC restart can occasionally resolve temporary issues. If crashes persist and produce an `exception_*.txt` file in the `cleanops\logs` folder, submit it in a support ticket for investigation.
+    *   *Rare/Unknown Crashes:* Sometimes crashes can occur randomly. A PC restart can occasionally resolve temporary issues. If crashes persist and produce an `exception_*.txt` file in the `cleanops\logs` folder, submit it in a support ticket for investigation.
 
 5. **Corrupted Game Files:** Less common, but BO3 files might be corrupted.
 
     *   **Solution:** Verify the integrity of game files via Steam (Right-click BO3 in Library > Properties > Installed Files > Verify integrity...).
 
-**Important:** Always ensure you're running the latest version of the Clean Ops Updater (`cleanopsT7_updater.exe`) downloaded from the official GitHub releases.
-
-## 6. Why does the Updater fail to download d3d11.dll / Stuck downloading?
-
-**Answer:**
-
-This error message appears in the console window when launching `cleanopsT7_updater.exe` and means the Updater could not download the necessary `d3d11.dll` file from GitHub.
-
-**Causes & Solutions:**
-
-1.  **Antivirus / Firewall Blocking:** Your antivirus (e.g., Bitdefender, Malwarebytes, Avast, etc.) or firewall might be blocking the download connection to GitHub or flagging the download itself.
-
-    *   **Solution:** Check your antivirus/firewall logs. Add an exclusion for `cleanopsT7_updater.exe` and `d3d11.dll` ALSO potentially allow connections to GitHub or temporarily disable the AV/firewall during the first launch to download the files, then add exclusions and re-enable. See [FAQ #1](https://github.com/notnightwolf/cleanopsT7/wiki/Frequently-Asked-Questions#1-why-does-my-antivirus-flag-clean-ops-as-a-threat). For some users a PC restart after adding exclusions will help for it to take effect.
-
-2.  **Network Issues:** A poor internet connection, VPN interference, or specific network settings could block direct downloads from GitHub.
-
-    *   **Solution:** Check your internet connection. Temporarily disable your VPN to see if it resolves the issue. Check if any network-level filters might be blocking GitHub downloads.
-
-3.  **Permissions Issue:** The Updater might lack the necessary permissions to write the downloaded file to the `cleanops` folder within the game directory.
-
-    *   **Solution:** Try running `cleanopsT7_updater.exe` as an Administrator (Right-click > Run as administrator). This often helps if the game is installed in a protected location like `Program Files`.
-
-4.  **Temporary GitHub/Network Outage:** Although rare, the connection might fail due to temporary issues outside your control.
-
-    *   **Solution:** Wait a few minutes and try launching again.
-
-**Troubleshooting Steps:**
-
-1.  Ensure `cleanopsT7_updater.exe` is in the main Black Ops 3 directory (not inside the `cleanops` subfolder).
-2.  Check your antivirus quarantine and add necessary exclusions ([FAQ #1](https://github.com/notnightwolf/cleanopsT7/wiki/Frequently-Asked-Questions#1-why-does-my-antivirus-flag-clean-ops-as-a-threat)).
-3.  Try running `cleanopsT7_updater.exe` as Administrator.
-4.  Temporarily disable VPN/Firewall for testing.
-5.  Restart your PC (this has surprisingly fixed download/injection issues for some users).
-
-## 7. What can I do if I get the Error verifying SteamID64?
+## 6. What can I do if I get the Error verifying SteamID64?
 
 **Answer:**
 
@@ -148,7 +113,7 @@ This error typically occurs shortly after launching the game with Clean Ops and 
 
     *   **Solution:** Restarting your PC can often resolve temporary glitches with the Steam client or related processes.
 
-## 8. Why am I getting kicked / disconnected from servers?
+## 7. Why am I getting kicked / disconnected from servers?
 
 **Answer:**
 
@@ -178,9 +143,9 @@ Getting kicked or disconnected can happen for several reasons:
 
     *   **Solution:** Disable "Spoof DLC" if you don't have the map files, or acquire the necessary files (Clean Ops does not provide these).
 
-If you suspect a specific player is repeatedly kicking you unfairly, reporting them *may* eventually lead to them being blacklisted if they are also found to be cheating, but Clean Ops cannot directly stop all kick methods.
+If you suspect a specific player is repeatedly kicking you unfairly, reporting them *may* eventually lead to them being blacklisted, but Clean Ops cannot directly stop all kick methods.
 
-## 9. How do I change the hotkey for the menu?
+## 8. How do I change the hotkey for the menu?
 
 **Answer:**
 
@@ -189,7 +154,7 @@ You can change the key used to open/close the Clean Ops menu (default is `Insert
 1.  **Using the In-Game UI (Recommended if possible):**
     *   Open the Clean Ops menu with the current hotkey (default: `Insert`).
     *   Go to the **"Settings"** tab.
-    *   Expand the **["System"](https://github.com/notnightwolf/cleanopsT7/wiki/Full-Explanation-of-the-Ingame-User-Interface#system)** submenu.
+    *   Expand the [Settings -> System](https://github.com/notnightwolf/cleanopsT7/wiki/Full-Explanation-of-the-Ingame-User-Interface#system) submenu.
     *   Find the **"Hotkey Value"** text field.
     *   Click the **"available hotkeys"** button next to it. This opens a Microsoft webpage listing Virtual-Key Codes.
     *   Find the key you want to use on the webpage and copy its **hexadecimal value** (the column starting with `0x..`). For example, F1 is `0x70`.
@@ -206,7 +171,7 @@ You can change the key used to open/close the Clean Ops menu (default is `Insert
     *   Save the `config.json` file.
     *   Relaunch the game. The new key should now work.
 
-## 10. Clean Ops doesn't inject / Menu doesn't appear / No "Clean Ops T7" text
+## 9. Clean Ops doesn't inject / Menu doesn't appear / No "Clean Ops T7" text
 
 **Answer:**
 
@@ -216,15 +181,15 @@ If you launch the game but the "Clean Ops T7" text doesn't appear in the top-rig
 
 1.  **Antivirus Interference:** Your antivirus might be deleting the `d3d11.dll` silently.
 
-    *   **Solution:** Double-check your antivirus quarantine and ensure `d3d11.dll` and potentially `cleanopsT7_updater.exe` are excluded. See [FAQ #1](https://github.com/notnightwolf/cleanopsT7/wiki/Frequently-Asked-Questions#1-why-does-my-antivirus-flag-clean-ops-as-a-threat).
+    *   **Solution:** Double-check your antivirus quarantine and ensure the `d3d11.dll` is excluded. See [FAQ #1](https://github.com/notnightwolf/cleanopsT7/wiki/Frequently-Asked-Questions#1-why-does-my-antivirus-flag-clean-ops-as-a-threat).
 
 2.  **Incomplete/Corrupted Clean Ops Files:** If the `cleanops` folder or its contents are missing or corrupted (e.g., due to failed download or AV action), Clean Ops may not load correctly.
 
-    *   **Solution:** Delete the `cleanops` folder entirely and relaunch using `cleanopsT7_updater.exe` to allow it to redownload necessary files.
+    *   **Solution:** Delete the `cleanops` folder entirely and relaunch the Game to allow it to redownload necessary files.
 
 Verify the "Clean Ops T7" text appears in the top-right corner as confirmation of successful injection.
 
-## 11. Clean Ops causes FPS drops or stuttering
+## 10. Clean Ops causes FPS drops or stuttering
 
 **Answer:**
 
@@ -250,7 +215,7 @@ Clean Ops includes a fix specifically designed to *improve* FPS by disabling con
 
 If performance is significantly worse *only* with Clean Ops compared to vanilla BO3 on capable hardware, consider creating a support ticket with your PC specs and details about when the stuttering occurs.
 
-## 12. How does Clean Ops detect/kick cheaters? / How is this different from t7patch?
+## 11. How does Clean Ops detect/kick cheaters? / How is this different from t7patch?
 
 **Answer:**
 
@@ -267,7 +232,7 @@ Clean Ops identifies and removes cheaters based on a **manually curated database
 *   Clean Ops T7 includes *all* the essential security and bug fixes **PLUS** the automatic cheater removal feature based on its blacklist database, the server browser, the reporting system, and other quality-of-life features.
 *   Because Clean Ops replaces t7patch's features, they are **not compatible** and should not be run together. Clean Ops is intended as a complete replacement, especially for multiplayer.
 
-## 13. Why can my friends not join my party, or why can't we stay in a party??
+## 12. Why can my friends not join my party, or why can't we stay in a party??
 
 **1st Answer:**
 
@@ -277,19 +242,15 @@ This issue is typically related to the **IP-Spoofing** feature in Clean Ops, whi
 
 - **Solution:**
 
-  *   Temporarily change the **"Networking Protection"** setting ([Settings -> Protections](https://github.com/notnightwolf/cleanopsT7/wiki/Full-Explanation-of-the-Ingame-User-Interface#protections)) to "Friends Only" or "Everyone" but this partially defeats the purpose of IP spoofing while the setting is active. Remember to set it back to your preferred protection level afterwards.
-
-**Symptom:** You cannot join a public match as a party.
-
-- **Solution:**
-
-  *   The **"Advanced IP-Spoofing"** feature, while providing extra security, is known to prevent parties from joining a public match together. In the Clean Ops menu, go to [Settings -> Protections](https://github.com/notnightwolf/cleanopsT7/wiki/Full-Explanation-of-the-Ingame-User-Interface#protections) and **uncheck** this option.
+    *   Make sure you are not currently connected to a Server or in a running Game, the party must be formed before queuing or joining a server.
 
 **2nd Answer:**
 
   * **NAT Type Mismatch:** If problems persist, it could be a NAT Type mismatch. All players should ideally have an "Open" NAT type. This may require configuring port forwarding on your router. You can find the specific ports on the [Activision Support Page](https://support.activision.com/uk/en/articles/ports-used-for-call-of-duty-games).
 
-## 14. Does Clean Ops unlock items / camos / levels?
+    *   Alternatively you can enable the **"Spoof NAT Type"** Setting in [Tools -> Spoofing](https://github.com/notnightwolf/cleanopsT7/wiki/Full-Explanation-of-the-Ingame-User-Interface#spoofing). It forces your NAT Type to appear as "Open". This can be helpful for resolving issues when trying to join or create a party with friends.
+
+## 13. Does Clean Ops unlock items / camos / levels?
 
 **Answer:**
 
@@ -297,14 +258,14 @@ Clean Ops T7 **partially** addresses item unlocks, but it's not a comprehensive 
 
 *   It **does not** include a general "Unlock All" for weapons, camos, specialist gear, or player levels. Its primary focus remains on security, anti-cheat, bug fixes, and general quality-of-life improvements for multiplayer. Adding a *broad* unlock tool is considered outside the scope and philosophy of the project.
 
-**However, we have recently enabled Black Market spoofing.** This feature *temporarily unlocks all Black Market items* for as long as Clean Ops is running. This change was specifically implemented to prevent players from resorting to external cheat software to achieve this particular type of unlock.
-*   You can enable or disable this feature via a checkbox found under **[Tools -> Spoofing](https://github.com/notnightwolf/cleanopsT7/wiki/Full-Explanation-of-the-Ingame-User-Interface#spoofing)** in the Clean Ops in-game menu.
+**However, we have enabled Black Market spoofing.** This feature *temporarily unlocks all Black Market items* for as long as Clean Ops is running. This change was specifically implemented to prevent players from resorting to external cheat software to achieve this particular type of unlock.
+*   You can enable or disable this feature via a checkbox found under [Tools -> Spoofing](https://github.com/notnightwolf/cleanopsT7/wiki/Full-Explanation-of-the-Ingame-User-Interface#spoofing) in the Clean Ops in-game menu.
 
-Using *other external* tools like MXT for unlocking items (beyond the Black Market items Clean Ops provides) while running Clean Ops may still cause conflicts or crashes (see [FAQ #15](https://github.com/notnightwolf/cleanopsT7/wiki/Frequently-Asked-Questions#15-is-clean-ops-compatible-with-other-modstools-mxt-t7patch)) and has led to players being added to the Clean Ops blacklist for cheating if aimbot/other cheats were used, even briefly.
+Using *other external* tools like MXT for unlocking items (beyond the Black Market items Clean Ops provides) while running Clean Ops may still cause conflicts or crashes (see [FAQ #14](https://github.com/notnightwolf/cleanopsT7/wiki/Frequently-Asked-Questions#14-is-clean-ops-compatible-with-other-modstools-mxt-t7patch)) and has led to players being added to the Clean Ops blacklist for cheating if aimbot/other cheats were used, even briefly.
 
 The previous instances of players receiving free Black Market packs upon first launching Clean Ops were indeed an unintended side effect of the DLC spoofing feature interacting with how the game grants promotional items. The current Black Market spoofing is an intentional, temporary unlock feature.
 
-## 15. Is Clean Ops compatible with other mods/tools (MXT, t7patch)?
+## 14. Is Clean Ops compatible with other mods/tools (MXT, t7patch)?
 
 **Answer:**
 
@@ -316,7 +277,7 @@ Clean Ops T7 is generally **not compatible** with other mods or tools that modif
 
 **Recommendation:** For the best stability and intended functionality, run Clean Ops T7 standalone without other DLLs, injectors, or major game modification mods active.
 
-## 16. How do I appeal a ban? / Why was I banned?
+## 15. How do I appeal a ban? / Why was I banned?
 
 **Answer:**
 
