@@ -13,9 +13,9 @@ The CleanOps T7 Patch was created to enable everyone to safely play *Call of Dut
 #### **IP-Spoofing**
 - Protects players from potential targeted attacks by masking their real IP addresses.
 - Minimizes the risk of DoS attacks or other network-based exploits.
-> You will need to have your [Protections](https://github.com/notnightwolf/cleanopsT7/wiki/Full-Explanation-of-the-Ingame-User-Interface#protections) Settings set to either **"Friends Only"** or **"Everyone"** for your friends to be able to join your party, as the game requires the real IP address for this action. You can switch that back to your previous Setting once you reach your desired Party Size.
+> You will need to have your [Settings -> Protections](https://github.com/notnightwolf/cleanopsT7/wiki/Full-Explanation-of-the-Ingame-User-Interface#protections) Settings set to either **"Friends Only"** or **"Everyone"** for your friends to be able to join your party, as the game requires the real IP address for this action. You can switch that back to your previous Setting once you reach your desired Party Size.
 
-> Although when **Advanced IP-Spoofing** is enabled, partying up with other players does not work.
+> When **Advanced IP-Spoofing** is enabled, the party must be formed before queuing or joining a server.
 
 #### **Exploit Patching**
 - Addresses many well-known exploits, including those used to crash or kick players, or gain unfair advantages during gameplay.
@@ -32,6 +32,9 @@ The CleanOps T7 Patch was created to enable everyone to safely play *Call of Dut
 #### **Server Browser**
 - Provides a convenient in-game tool for finding active servers.
 - Supports filtering by region and shows server details and player count for a seamless match-finding experience.
+
+#### **p2p Hosting**
+- Allows players to host their own p2p Session that are better protected against Server Exploits.
 
 #### **Report System**
 - Allows players to report suspected cheaters directly through the CleanOps UI.
@@ -51,7 +54,6 @@ This patch is a standalone solution and includes all the security features from 
 ### Known Limitations
 While the patch is designed to enhance your experience, there are a few things to keep in mind:
 - If a cheater gets kicked by CleanOps, they might retaliate by crashing the session. Unfortunately, this is a possibility when dealing with bad actors in the community.
-- The patch is exclusively available for Windows, with no plans to extend support to Linux or other operating systems in the foreseeable future.
 
 ## Ethical Use of the Patch
 
