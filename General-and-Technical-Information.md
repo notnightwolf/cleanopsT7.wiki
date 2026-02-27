@@ -10,6 +10,15 @@ The CleanOps T7 Patch was created to enable everyone to safely play *Call of Dut
 
 ### Key Features Explained
 
+#### **p2p Hosting**
+- Allows players to host their own p2p sessions that are better protected against server exploits.
+- **Decentralized Infrastructure:** Removes the dependency on unreliable/broken official dedicated servers or the need to host servers for a separate client. Since any player can host a session, the game’s multiplayer remains accessible and independent of external financing.
+- **Community Longevity:** Ensures the game stays alive as long as there are players, as the hosting power is in the hands of the community rather than a single entity.
+
+> **⚠️ Security Warning:** Hosting a P2P session naturally requires a direct connection, which exposes your IP address to other players in the session. To protect your privacy and prevent potential network attacks, we **strongly recommend using a VPN** when hosting. 
+> 
+> *Note: High-quality services like [Mullvad VPN](https://mullvad.net/) have proven to work exceptionally well with Clean Ops, providing security without compromising connection stability.*
+
 #### **IP-Spoofing**
 - Protects players from potential targeted attacks by masking their real IP addresses.
 - Minimizes the risk of DoS attacks or other network-based exploits.
@@ -32,9 +41,6 @@ The CleanOps T7 Patch was created to enable everyone to safely play *Call of Dut
 #### **Server Browser**
 - Provides a convenient in-game tool for finding active servers.
 - Supports filtering by region and shows server details and player count for a seamless match-finding experience.
-
-#### **p2p Hosting**
-- Allows players to host their own p2p Session that are better protected against Server Exploits.
 
 #### **Report System**
 - Allows players to report suspected cheaters directly through the CleanOps UI.
