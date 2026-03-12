@@ -100,13 +100,13 @@ To the right, it displays the total number of sessions currently found by the pa
 
 At the top of the Sessions tab, you can configure your own P2P session.
 
-![Sessions - Host](https://github.com/user-attachments/assets/877accbb-de8f-43b9-9c94-141c63070da9)
+![Sessions - Host](https://github.com/user-attachments/assets/3ce1e76c-5051-4cd1-bb8b-dae97cd37df5)
 
 * **"Region"** (Dropdown)
   * Allows you to advertise a specific region location for your lobby. This should be set to your own home region.
 * **"Min Players"**
   * Allows you to manually adjust the minimum player count required to start the match countdown.
-* **"Force Host"**
+* **"Start Hosting"**
   * Enables the P2P hosting feature. Once enabled, you must search for a standard Public Match (e.g., Team Deathmatch) using the normal in-game menus to open the lobby.
 * **"Force Non-Dlc Lobby"**
   * Checked by default, this ensures your lobby appears as a base-game lobby and restricts the map pool accordingly to allow more players to join. Unchecking this allows for DLC map gameplay.
@@ -170,7 +170,7 @@ You can enter any User's SteamID64 to view their recent games in Theater mode. S
 
 The **"Troubleshooting"** Submenu is designed to help you quickly recover from certain in-game issues, such as being stuck in a loading screen, experiencing a bluescreen or frequent Disconnects.
 
-![Tools - Troubleshooting](https://github.com/user-attachments/assets/fe861036-9b88-4486-8069-5b7784d9c2b4)
+![Tools - Troubleshooting](https://github.com/user-attachments/assets/46b982a4-022b-4083-a49c-38b591e50b35)
 
 It includes several tools:
 
@@ -181,11 +181,6 @@ It includes several tools:
   * Reloads your current lobby state. This can help if the game fails to transition properly between menus.
 
 <sub>These tools are intended to provide quick, non-invasive recovery options without needing to restart the entire game.</sub>
-
-* **"Loop Join"** 
-  * This  feature makes it significantly harder to be kicked out of a running multiplayer match.
-
-  > **⚠ Important: Loop Join should only be enabled in rare cases where you are experiencing frequent disconnects.** When activated, no other players can connect to your session.
 
 ## "Experimental"
 
@@ -245,10 +240,13 @@ The **"ImGui Toasts"** submenu allows you to toggle on or off various in-game no
 
 The **"Protections"** submenu allows you to toggle specific security layers.
 
-![Settings - Protections](https://github.com/user-attachments/assets/495eed8e-8ac5-4d93-8c05-dc7f59bf5949)
+![Settings - Protections](https://github.com/user-attachments/assets/35112caa-cdd1-46e0-a0a6-4f64f2f26718)
 
 * **"Networking"**
   * Decide who can request your ingame Information. Protects you from just anyone trying to join your Party, tracking your online Status or possibly trying to harm you.
+
+* **"Network Password"**
+  * Enter a custom Password to limit anyone without the same Password to interact with you in any way. <sub>Note: While similar to the T7 patch feature, it is not cross-compatible</sub>
 
 * **"Advanced IP-Spoofing"**
   * Masks your IP address from players using specific tools. <sub>**Note:** When enabled, the party must be formed **before** queuing or joining a server.</sub>
@@ -268,16 +266,16 @@ You can choose to disable the "Discord Rich Presence" and join our Discord serve
 
 This submenu provides Cleanops-related options.
 
-![Settings - System](https://github.com/user-attachments/assets/701be90b-5dce-4d24-8780-4ef70403a601)
+![Settings - System](https://github.com/user-attachments/assets/792f54b8-544f-4720-85f8-ee7722a6d0c1)
+
+* **"Menu Hotkey: ..."**
+  * Displays the current Hotkey to open the Clean Ops UI - Default is **Insert**. Click to change the Hotkey assignment - Press "ESC" to cancel.
 
 * **"Open UI on Startup"**
   * Determines whether the Cleanops UI should automatically open when the game starts.
 
 * **"Disable Disconnect Key - F2"**
   * Disables the "F2" key from acting as a disconnect shortcut.
-
-* **"Hotkey Value"**
-  * Allows you to change the hotkey that opens the UI. Click the arrow to apply. <sub>Valid values can be found via the ["available hotkeys"](https://learn.microsoft.com/en-us/windows/win32/inputdev/virtual-key-codes) button.</sub>
 
 * **"Open Directory"**
   * Opens the Cleanops folder inside your game directory where backgrounds, logs, and config files are stored.
