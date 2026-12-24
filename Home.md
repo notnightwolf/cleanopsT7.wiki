@@ -1,18 +1,13 @@
-# CleanOpsT7 Wiki
+# Clean Ops T7 Wiki
 
-Your resource for everything related to the CleanOps T7 Patch for *Call of Duty: Black Ops III*.
+Everything about Clean Ops, the patch for *Call of Duty: Black Ops III*.
 
-## Quick Navigation
+- **[About Clean Ops](https://github.com/notnightwolf/cleanopsT7/wiki/General-and-Technical-Information):** what it does and how it protects you.
+- **[The Clean Ops Menu](https://github.com/notnightwolf/cleanopsT7/wiki/Full-Explanation-of-the-Ingame-User-Interface):** every tab and setting explained, with pictures.
+- **[Frequently Asked Questions](https://github.com/notnightwolf/cleanopsT7/wiki/Frequently-Asked-Questions):** help with problems, reports and bans.
 
-- **[General & Technical Information](https://github.com/notnightwolf/cleanopsT7/wiki/General-and-Technical-Information)**  
-  Get an overview of the patch’s purpose, features, and technical details.
+**New here?** The [README](https://github.com/notnightwolf/cleanopsT7#windows--linux-installation) shows how to install Clean Ops. You can also download it on [cleanops.dev](https://cleanops.dev).
 
-- **[Frequently Asked Questions](https://github.com/notnightwolf/cleanopsT7/wiki/Frequently-Asked-Questions)**  
-  Find answers to common questions and solutions for issues related to the Clean Ops T7 patch.
-
-- **[User Interface Documentation](https://github.com/notnightwolf/cleanopsT7/wiki/Full-Explanation-of-the-Ingame-User-Interface)**  
-  Learn how to use and customize the in-game UI.
-
-For further help or questions, join our [Discord Server](https://discord.gg/3hR2ffzhfV).
+If you need help, join our [Discord Server](https://discord.gg/3hR2ffzhfV).
 
 Happy gaming!

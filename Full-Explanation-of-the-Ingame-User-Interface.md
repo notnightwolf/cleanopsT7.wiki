@@ -1,293 +1,302 @@
-# Startup Toast
+This page explains every part of the Clean Ops menu.
 
-If the patch has been injected successfully into the **Call of Duty: Black Ops 3** process, you will see a Toast Notification in the bottom right corner just at the end of the Startup Animation.
+**On this page**
 
-![Insert Toast](https://github.com/user-attachments/assets/b88dc0e5-e7e9-4f4a-a70a-36942be56c53)
+- [Opening the menu](#opening-the-menu)
+- [Players](#players): who is in your lobby, and [reporting a player](#reporting-a-player)
+- [Sessions](#sessions): find and join a match, and [P2P Hosting](#p2p-hosting)
+- [Tools](#tools): [Spoofing](#spoofing), [Enhancements](#enhancements), [Custom Games](#custom-games), [Theater](#theater), [Profile Snapshot](#profile-snapshot)
+- [Settings](#settings): [Appearance](#appearance), [Security](#security), [System](#system), [Notifications](#notifications), [Discord](#discord)
+- [Logs](#logs)
+- [Pages that open when they are needed](#pages-that-open-when-they-are-needed): [Join Requests](#join-requests), [Stats Protection](#stats-protection), [Workshop Protection](#workshop-protection)
 
-From now on, you can access the Ingame User Interface by pressing the **"Insert"** key on your keyboard. This Hotkey can also be changed in the **"Settings"** Tab under [System](https://github.com/notnightwolf/cleanopsT7/wiki/Full-Explanation-of-the-Ingame-User-Interface#system) <sub>This also closes the Ingame User Interface.</sub>
+# Opening the menu
 
-> **Vanilla Mode:** If you wish to play without Clean Ops active for a session, hold the **SHIFT** key immediately after launching Black Ops 3 until a popup appears; Clean Ops will not load for that session.
+The menu opens by itself once the game has started. After that, press `Insert` to open or close it. On a controller, press and hold the right stick to open it, and press it again to close it.
 
-# "Players" - Tab
+You can change the key and turn off the automatic opening under [Settings > System](#system).
 
-Upon first opening the Ingame User Interface, the initial page you see is the **"Players"** tab.
+**Using the menu:** just use your mouse. Click tabs, buttons and players, drag sliders, and scroll through lists with the mouse wheel.
 
-![Players](https://github.com/user-attachments/assets/7db32bc2-bc6d-4823-8fe8-00052ce92646)
+You can also use a controller, or only the keyboard:
 
-Here you can see a list of players connected, including yourself _(highlighted)_, friends _(highlighted)_, other players in your party, or even everyone in the lobby.
+| | Controller | Keyboard |
+|---|---|---|
+| Move | Left stick or D-pad | Arrow keys |
+| Select | `A` | `Enter` |
+| Go back | `B` | `Esc` |
+| Change the tab | `LB` / `RB` | `Q` / `E` |
 
-This list is divided into three columns:
-* **"Flags"**  
-  * Displays a generic **User Icon** (Color indicates status) or a **Crown Icon**. A **Crown** indicates the player is the Host of the current Party (if in menus) or the Host of the P2P Session.
-* **"GamerTag"**  
-  * Each row displays the name of a different user.
-* **"SteamID"**  
-  * Each row displays the last 5 digits of a SteamID64, click to copy the user’s entire SteamID64.
+**Move and resize:** drag the menu by its background to move it. Drag the bottom right corner to change its size. Clean Ops remembers both.
 
-## User Settings
+**Connection status:** the light at the bottom right shows whether you are connected to Steam, Demonware (the online service of the game) and Clean Ops. `ONLINE` means that all three work. Otherwise it names what is missing. Move the mouse over it to see the details.
 
-You can **click anywhere on a player's row** to open the small **Player Settings** window.
+**Playing without Clean Ops:** hold `Shift` right after you start the game, until a message about Vanilla Mode appears. Clean Ops isn't loaded for this session.
 
-![Players + Player Settings Window](https://github.com/user-attachments/assets/ed0ff4fd-651d-49ce-b12e-a99b5ac40eae)
+# Players
 
-At the top of this window, you will see the **Gamertag** and **SteamID** of the selected player. 
+Shows everyone in your lobby or match. In a match with teams, the list is split into your team and the enemy team, with score, kills, deaths and ping.
 
-*   **Name Detection:** If the player's In-game Name matches their Steam Name, only the In-game Name is shown. However, if they do not match (name spoofing), the real Steam Name will be displayed below in brackets `[...]`.
+![Players](images/players.jpg)
 
-Below the name, you will have two clickable options:
+Tags next to a name:
 
-* **"View Profile"**  
-  * Opens the player’s Steam profile in the Steam Overlay.
-* **"Report"**  
-  * When clicked, the **Report Player Window** appears.
+| Tag | Meaning |
+|---|---|
+| `YOU` | This is you |
+| `HOST` | The host of the lobby |
+| `FRIEND` | On your Steam friends list |
+| `FLAGGED` | On the cheater list, or uses a fake Steam ID |
 
-## Report Player Window
+If you aren't in a lobby, the tab offers to host one or to find a session.
 
-![Players + Player Settings Window + Report Window](https://github.com/user-attachments/assets/81cdb7e0-3d2f-47d9-8260-2a80809df891)
+## Player Details
 
-This window provides a list of common cheating behaviors to report. You can select one or more options using checkboxes:
+Click a player to open their details on the right.
 
-  * **"Aimhacks"**
-  * **"Wallhacks"**
-  * **"Exploiting"**
-  * **"Godmode"**
+![Player Details](images/player-details.jpg)
 
-After selecting the relevant options, you can click **"Submit"** to send the report or **"Cancel"** to close the window without reporting. The patch will send information about the reported player to allow us to verify potential cheating and take action if necessary.
+- **Steam name:** the name on their Steam profile. It can differ from the name in the game.
+- **Steam ID:** their SteamID64. **COPY ID** copies it.
+- **Identity:** whether Clean Ops has checked their Steam ID (`Verified`, `Checking ...` or `Flagged`).
+- **STEAM PROFILE:** opens their profile in the Steam overlay.
 
-<sub>⚠ Please only report players for these reasons. Reporting **Once** is enough. **Note:** Reports can only be submitted while you are currently in a match with the player; the feature is unavailable pregame lobbies.</sub>
+## Reporting a Player
 
-# "Sessions" - Tab
+Choose one or more reasons under **Report for cheating**, then click **SEND REPORT**.
 
-When selected, this opens the **"Sessions"** tab.
+| Reason | Use it for |
+|---|---|
+| **Aimbot** | Aims on its own: soft aim, triggerbots, hard-locking snaps |
+| **Wallhack** | Sees players through walls |
+| **Exploiting** | Lags, crashes or kicks other players |
+| **Godmode** | Can't be killed, or is invisible |
 
-![Sessions](https://github.com/user-attachments/assets/3b5b6a4f-6df1-4c2b-b878-9ac875a6da45)
+- Reports work in public Multiplayer, while you are in a match with the player.
+- One report is enough.
+- Please report cheating only. Insults, camping or annoying weapons are not a reason for a ban.
+- Flagged players don't need a report.
 
-Here, you can see a list of sessions that currently have players connected. The list shown (Zombies, Campaign, Multiplayer) depends on which game mode you currently have selected in the main menu. If you are connected to a session, that row will be highlighted.
+# Sessions
 
-**Each row in the session list is clickable** to show more detailed information.
+Shows the sessions you can join. The list follows the mode you have open in the game: Multiplayer, Zombies or Campaign.
 
-This list is divided into several columns:
-* **"Type"**  
-  * Displays the server icon (p2p or Dedicated).
-* **"Region"**  
-  * Displays the country code of the host.
-* **"Mode"**  
-  * Displays the current game mode.
-* **"Map"**  
-  * Displays the map being played or "in Lobby".
-* **"DLC"**  
-  * Indicates whether the session is hosting DLC maps, with a dash (—) representing a "normal" session and a check mark (✓) representing a "DLC" session.
-* **"Clients"**  
-  * Each row displays the current number of connected users and the maximum allowed.
+![Sessions](images/sessions.jpg)
 
-## Session Details
+- **Search** by mode, map, country or session ID.
+- **P2P only** shows only lobbies hosted by players, no official servers (Multiplayer only).
+- **Hide empty** hides sessions without players. It is on by default.
+- **Sort** the list with a click on a column title.
 
-When a row is clicked, a small **Session Details** window appears on the right side of the UI.
+Tags in the list: `P2P` is a lobby hosted by a player, `HC` is a Hardcore mode, `DLC` needs the map packs.
 
-![Sessions + Server Info Window](https://github.com/user-attachments/assets/d781eae2-cd53-4a78-bd2c-cbc4ddc55514)
+## Joining a session
 
-In this window, you will see more detailed information about the session's location. The clickable **"Join Session"** button allows you to join any session you select in the browser.
+Click a session to see its map, players, ping and location, then click **JOIN SESSION**. In the session you are in, the button changes to **LEAVE SESSION**.
 
-## "Region Filter"
+**Empty official servers:** turn off **Hide empty** to see them. You choose the game mode the server starts with, and in Multiplayer also whether it may use DLC maps. You can start up to 3 of them per minute.
 
-Above the list on the left side, there is a clickable dropdown menu that allows you to filter for a specific region if needed.
+> Public Multiplayer needs a connection to Clean Ops. If it is lost for more than a few minutes, public matches are locked until it is back. Zombies, Campaign and Custom Games still work.
 
-![Sessions + Region Dropdown](https://github.com/user-attachments/assets/8ca07c8a-c257-479b-b6ad-d4e0b428ea13)
+## P2P Hosting
 
-To the right, it displays the total number of sessions currently found by the patch. Sessions without connected players will not appear in the session browser.
+Host a public lobby on your own PC, for example when the official servers are down. Every Black Ops III player can find and join it, not just Clean Ops users.
 
-## Host Your Own Session (P2P)
+Open the page with **HOST A LOBBY** in the Sessions or Players tab.
 
-At the top of the Sessions tab, you can configure your own P2P session.
+![P2P Hosting](images/hosting.jpg)
 
-![Sessions - Host](https://github.com/user-attachments/assets/3ce1e76c-5051-4cd1-bb8b-dae97cd37df5)
+1. Open **Multiplayer** in the game. You must be the leader of your party.
+2. Choose the lobby settings and click **START HOSTING**. Clean Ops opens the public lobby for you.
+3. The match starts when enough players have joined. Vote for a map and play. After the match, everyone returns to the lobby.
 
-* **"Region"** (Dropdown)
-  * Allows you to advertise a specific region location for your lobby. This should be set to your own home region.
-* **"Min Players"**
-  * Allows you to manually adjust the minimum player count required to start the match countdown.
-* **"Start Hosting"**
-  * Enables the P2P hosting feature. Once enabled, you must search for a standard Public Match (e.g., Team Deathmatch) using the normal in-game menus to open the lobby.
-* **"Force Non-Dlc Lobby"**
-  * Checked by default, this ensures your lobby appears as a base-game lobby and restricts the map pool accordingly to allow more players to join. Unchecking this allows for DLC map gameplay.
+| Lobby setting | What it does |
+|---|---|
+| **Players needed to start** | From 2 to 6. You can change it at any time, even while hosting. |
+| **Game mode** | The mode of your lobby. Hardcore modes rarely fill. It is fixed while you host. |
+| **DLC maps** | `OFF` fills faster, because many players don't own the DLC maps. For `ON` you need all map packs. It is fixed while you host. |
+| **Location** | Found automatically. Other players see the country in their list. |
 
-> **⚠ Security Warning:** Due to technical limitations, hosting a P2P session does expose your IP address to anyone using a similar tool, even if they are not connected to your session. We highly recommend using a VPN to protect yourself if you choose to host.
+**Stopping:** use **STOP HOSTING** in the lobby. During a match the button is **END GAME**. It works once nobody else is in the match, and your lobby stays open.
 
-# "Tools" - Tab
+**You can't leave a match you host while others play in it.** It would end for everyone.
 
-When selected, this opens the **"Tools"** tab, which contains several expandable submenus.
+> **About your IP address:** when you host, players in your lobby could see your IP address with a mod menu or network tools. Someone could use it to knock you offline (DDoS), but that's rare. A VPN like [Mullvad](https://mullvad.net/) hides it.
 
-![Tools](https://github.com/user-attachments/assets/101ccdcd-5383-46cd-8673-78b9f4e02b34)
+# Tools
 
-## **"Host Only"**
+## Spoofing
 
-This Submenu contains options that are only available when you are the host of a game. You can only host games in **Custom Games**, **Story Mode**, or **Zombies Mode**.
+![Spoofing](images/spoofing.jpg)
 
-<sub>**Note:** These settings do **not** apply to P2P Sessions created via the Sessions tab.</sub>
+- **Name and Clantag:** type a clantag, a name or both, then click **APPLY**. The text above the fields says how other players see you, and when they will see the new name. An empty name brings back your Steam name. Clean Ops uses the name again after a restart.
+- **DLC Ownership:** play DLC maps you don't own, with hosts who use Clean Ops. You need the DLC files on your PC. Official servers that play DLC maps kick you while this is on.
+- **Black Market:** use DLC weapons, camos, outfits and Mega GobbleGums you don't own.
+- **Open NAT Type:** your NAT type counts as Open, so you can play with anyone.
 
-![Tools - Host Only](https://github.com/user-attachments/assets/24ac5051-a91d-41ae-bd86-d8dd4c7d8be6)
+## Enhancements
 
-Here, you can select from different **Game Modes** and **Maps** using dropdown menus. Once you’ve made your selection, click the **arrow icon** next to the dropdown to confirm your choice.
+![Enhancements](images/enhancements.jpg)
 
-Below these dropdown menus, you will find several buttons:
+- **FOV Scale:** higher shows more around you. It doesn't work in public Multiplayer, it would be unfair there.
+- **Viewmodel Position:** the distance of your weapon to the camera.
+- **Colored In-Game Text:** shows the game's own menu text in your secondary color.
+- **Same Names Everywhere:** shows a player's name and clantag the same way everywhere, in the game and in the Clean Ops menu. Only you see the difference.
+- **Skip Intro Movie:** no intro movie, from the next game start on.
 
-* **"Launch"**  
-  * Launches the game immediately without a 10-second timer.
-* **"End"**  
-  * Ends the current game session instantly.
-* **"Restart"**  
-  * Fully restarts the current game session.
-* **"Fast Restart"**  
-  * Instantly restarts the current game session without reloading assets.
+## Custom Games
 
-## "Spoofing"
+For matches you host yourself. It doesn't work for P2P lobbies, these have [their own page](#p2p-hosting).
 
-This Submenu lets you edit your in-game **Clan Tag**, **Username**, and networking flags.
+![Custom Games](images/custom-games.jpg)
 
-![Tools - Spoofing](https://github.com/user-attachments/assets/7b6e10ec-13d1-4376-b9f6-2bb4d2df3540)
+**In a Custom Games lobby** (Multiplayer): pick the map and the mode, then click **START GAME**.
 
-Simply enter a custom **Clan Tag** or **Username** of your choice. Once you’ve made your selection, click the **arrow icon** to confirm. When you restart your game, the last Name and Clan Tag you entered here will automatically be reused.
+**During the match:**
 
+- **FAST RESTART** restarts without loading the map again.
+- **RESTART** loads the map again.
+- **END GAME** ends the match.
 
-* **"Spoof DLC"**
-  * This Checkbox will allow you to play DLC Maps in Private Games if the Host has them. This only works if you have the files for the selected map.
+## Theater
 
-* **"Spoof Black Market"**
-  * This Checkbox temporarily unlocks all Black Market items for as long as Clean Ops is running.
+![Theater](images/theater.jpg)
 
-* **"Spoof NAT Type"**
-  * Forces your NAT Type to appear as "Open". This can be helpful for resolving issues when trying to join or create a party with friends.
+- **Recent games of a player:** enter a SteamID64 and click **LOAD**. Their last matches then show up in the game's Theater, where you can watch them. Click **LOAD** with an empty field to go back to your own.
+- **X-Ray:** shows players through walls in films, teammates in blue and enemies in red. Choose **Enemies** or **Both teams**.
+- **From your recent matches:** verified players you played with since the game started. Click one to put their Steam ID into the field.
 
-## "Theater"
+## Profile Snapshot
 
-This Submenu allows access to specific player replays.
+Choose the picture on your Combat Record. The page works in the main menu, while the game is connected to Demonware.
 
-![Tools - Theater](https://github.com/user-attachments/assets/8e7c2b2f-ef5d-466f-b4ee-6485c1596bbb)
+![Profile Snapshot](images/profile-snapshot.jpg)
 
-You can enter any User's SteamID64 to view their recent games in Theater mode. Simply enter an ID, click the Arrow to confirm, then navigate to the Theater mode in Black Ops 3. <sub>This Feature is mainly used by Cleanops-Admins to process User-Reports.</sub>
+- **Upload JPEG** adds a picture from your PC. Uploads are private.
+- Click a picture, then **USE AS SNAPSHOT** to show it on your Combat Record, or **DELETE** to remove it.
 
-## Troubleshooting
+# Settings
 
-The **"Troubleshooting"** Submenu is designed to help you quickly recover from certain in-game issues, such as being stuck in a loading screen, experiencing a bluescreen or frequent Disconnects.
+A line under the name of a page tells you what you have changed there.
 
-![Tools - Troubleshooting](https://github.com/user-attachments/assets/46b982a4-022b-4083-a49c-38b591e50b35)
+## Appearance
 
-It includes several tools:
+![Appearance](images/appearance.jpg)
 
-* **"Server Disconnect"**
-  * Instantly disconnects you from your current server. Useful if you're stuck in a match through normal means.
+- **Colors:** the primary color is for panels and bars, the secondary color for highlights. A click opens the color picker, which also takes HEX, RGB and HSV values. **DEFAULT** brings back the original color.
+- **Background:** click **OPEN FOLDER**, put your own pictures or GIFs into the folder (`.jpg`, `.png` or `.gif`), then pick one.
+- **Backdrop Darkness:** higher makes the background darker and the text easier to read.
+- **Steam Avatars:** shows Steam profile pictures in the Players tab. Off shows initials.
 
-* **"Reload Lobby"**
-  * Reloads your current lobby state. This can help if the game fails to transition properly between menus.
+## Security
 
-<sub>These tools are intended to provide quick, non-invasive recovery options without needing to restart the entire game.</sub>
+![Security](images/security.jpg)
 
-## "Experimental"
+**Connectivity Filter:** who can connect to you over Steam. Party Privacy in the game follows this setting.
 
-Contains new features that are currently in testing.
+| Option | Meaning |
+|---|---|
+| **Everyone** | Anyone can connect to you and could see your IP address. |
+| **Friends** (default) | Only your Steam friends can connect to you. |
+| **Block all** | Nobody can connect to you, so friends can't join you either. |
 
-![Tools - Experimental](https://github.com/user-attachments/assets/1160c0c9-32cc-4aac-9b3f-8a6bc33e7205)
+**Join Approval:** whether you are asked before someone joins you. In P2P lobbies you host, you are only asked for your party.
 
-* **"Viewmodel Position"**
-  * Adjusts the position of your weapon model on the screen (Field of View). Use the `-` and `+` buttons to adjust the value between **0** (Default) and **5**.
+| Option | Meaning |
+|---|---|
+| **Never** | Players get in right away. |
+| **Strangers** (default) | You are asked about players who aren't your friends. |
+| **Everyone** | You are asked about everyone. |
 
-# "Settings" - Tab
+How to answer: [Join Requests](#join-requests).
 
-When selected, this opens the **"Settings"** tab, which contains several expandable submenus.
+**IP Spoofing:** always on. It hides your IP address from other players. Hosts, players in lobbies you host, your party and friends could still see it with a mod menu or network tools. With the Connectivity Filter on **Everyone** the protection is limited.
 
-![Settings](https://github.com/user-attachments/assets/3f3b1095-3876-4fed-92f8-5912e4fd7e93)
+**Network Password:** you can only play with people who use the same password. Leave it empty to play normally. It isn't saved and is empty after a restart. It doesn't work together with the password of the t7patch.
 
-## "Appearance"
+**Stats Protection:** after a match you see what changed in your stats and decide if it's saved. It turns on by itself when you join a P2P lobby, and off when you join an official server or host. More: [Stats Protection](#stats-protection).
 
-The **"Appearance"** submenu allows you to customize various visual aspects of the interface.
+## System
 
-![Settings - Appearance](https://github.com/user-attachments/assets/ecaa9e3d-ad2c-4420-bdaa-dd49ac1b9447)
+![System](images/system.jpg)
 
-* **"Primary Color"**
-  * Adjusts the primary color of the interface. You can manually modify the RGB and alpha values or click the color square to open the **Color Picker**.
+- **Menu Hotkey:** opens and closes the menu. Click the key, then press the new one.
+- **Quick-Leave Hotkey:** leaves the match at once (default `F2`). It doesn't work in a P2P match you host. The **X** next to it removes the key.
+- **Open on Startup:** the menu opens by itself when the game starts.
+- **Your Files:** opens the `cleanops` folder with your settings, logs and backgrounds.
+- **Restore Defaults:** resets every option and the menu size. Needs a second click.
 
-    ![Settings - Appearance + Color Picker](https://github.com/user-attachments/assets/aca5651f-adbf-4860-bb4d-f627ad9dfd54)
+Some keys can't be hotkeys because the menu needs them: the arrow keys, `Enter`, `Esc`, `Q`, `E`, `W`, `A`, `S`, `D`, `F7` and `F8`.
 
-* **"Secondary Color"**
-  * Adjusts the secondary color of the interface, used for highlights and accents. The same **Color Picker** functionality is available here.
+**To disable or remove Clean Ops,** see the [README](https://github.com/notnightwolf/cleanopsT7#uninstallation--disabling).
 
-* **"Background"**
-  * Lets you choose a custom background image for the interface from the dropdown list.
+## Notifications
 
-    ![Settings - Appearance + Background Image](https://github.com/user-attachments/assets/2560b69b-5cd8-44cc-a434-c44a55f1c50e)
+![Notifications](images/notifications.jpg)
 
-* **"Darkness"**
-  * A Slider to adjust the brightness of the interface background. A higher value darkens the background for better text visibility.
+Choose which toast notifications you see:
 
-* **"Sync Color With In-Game UI"**
-  * Syncs the primary color with the in-game UI elements.
+- **Info Requests:** someone asks for your lobby info, for example to join you. Off by default.
+- **Exploit Attempts:** someone tries to crash, kick or exploit you. On by default.
 
-## "ImGui Toasts"
+All other toast notifications always show. Everything is also in the [Logs](#logs) tab.
 
-The **"ImGui Toasts"** submenu allows you to toggle on or off various in-game notifications that appear in the bottom right corner.
+## Discord
 
-![Settings ImGui Toasts](https://github.com/user-attachments/assets/244ad2b3-9827-439e-85b4-fc6ce0a05bec)
+![Discord](images/discord.jpg)
 
-* **"Info Requests"**
-  * A Player requesting your ingame Information, either to join your Game, track your online Status or to possibly try to harm you.
+- **Discord Rich Presence:** your Discord profile shows the map and mode you play.
+- **Community:** opens our Discord server, with news, updates and help.
 
-* **"Blocked Info Requests"**
-  * An Attempt to request your ingame Information has been blocked by Clean Ops.
-* **"Exploit Attempts"**
-  * Notifiying you that a Player has possibly attempted to harm you (crashes, kicks, etc.).
+# Logs
 
-## "Protections"
+Shows what Clean Ops blocks and does for you while the game runs, and the chat.
 
-The **"Protections"** submenu allows you to toggle specific security layers.
+![Logs](images/logs.jpg)
 
-![Settings - Protections](https://github.com/user-attachments/assets/35112caa-cdd1-46e0-a0a6-4f64f2f26718)
+- **Search** for players, IDs and messages.
+- **Filter** by level: All, Info, Success, Warning or Error.
+- **Summary:** counts the entries by kind. Click a kind to see only those.
+- **Click an entry** to see all of it. If it names a player, you can open their Steam profile or copy their ID.
+- **COPY ALL** copies the whole list, **OPEN FOLDER** opens the log files, **CLEAR LOG** empties the list.
 
-* **"Networking"**
-  * Decide who can request your ingame Information. Protects you from just anyone trying to join your Party, tracking your online Status or possibly trying to harm you.
+Every game start begins a new log file in the `cleanops\logs` folder of your game directory. If you ask for help on Discord, attach the newest one.
 
-* **"Network Password"**
-  * Enter a custom Password to limit anyone without the same Password to interact with you in any way. <sub>Note: While similar to the T7 patch feature, it is not cross-compatible</sub>
+# Pages that open when they are needed
 
-* **"Advanced IP-Spoofing"**
-  * Masks your IP address from players using specific tools. <sub>**Note:** When enabled, the party must be formed **before** queuing or joining a server.</sub>
+These pages aren't in the tab bar. They appear when you have something to decide.
 
-* **"Stats Protection"**
-  * Prevents malicious modification of your game stats. This completely disables earning XP, weapon XP, camo progress, etc. This setting is automatically enabled when joining a P2P session, but can be manually disabled if you decide to trust the host.
+## Join Requests
 
-## "Discord"
+When someone wants to join you, a card in the corner shows who it is and who they bring along. Press `F7` to accept or `F8` to decline, or open the menu and answer there.
 
-This Submenu provides Discord related features.
+![Join request](images/join-request.jpg)
 
-![Settings - Discord](https://github.com/user-attachments/assets/52ed8c22-4567-411a-a5fd-b03d136cf72e)
+- Nobody gets in until you accept. Without an answer they are declined after 25 seconds.
+- Your answer also counts when they ask again within a minute.
+- If you are in somebody else's lobby, their game only waits 10 seconds. Accept anyway, then they can join again.
 
-You can choose to disable the "Discord Rich Presence" and join our Discord server from here. 😁
+Change who has to ask under [Settings > Security > Join Approval](#security).
 
-## "System"
+## Stats Protection
 
-This submenu provides Cleanops-related options.
+A malicious host can change your stats, for example to level 1000, and that could get your account flagged. With Stats Protection on, Clean Ops holds back your stats after the match and shows you every change.
 
-![Settings - System](https://github.com/user-attachments/assets/792f54b8-544f-4720-85f8-ee7722a6d0c1)
+![Stats Protection](images/stats-protection.jpg)
 
-* **"Menu Hotkey: ..."**
-  * Displays the current Hotkey to open the Clean Ops UI - Default is **Insert**. Click to change the Hotkey assignment - Press "ESC" to cancel.
+- **APPROVE & UPLOAD** saves the stats of this match.
+- **DISCARD & RESTART** saves nothing. The game closes and restarts through Steam.
 
-* **"Open UI on Startup"**
-  * Determines whether the Cleanops UI should automatically open when the game starts.
+Suspicious changes are marked in red. If you see any, discard them unless you are sure.
 
-* **"Disable Disconnect Key - F2"**
-  * Disables the "F2" key from acting as a disconnect shortcut.
+## Workshop Protection
 
-* **"Open Directory"**
-  * Opens the Cleanops folder inside your game directory where backgrounds, logs, and config files are stored.
+Some servers ask your game to download Workshop content. Clean Ops blocks that and lets you decide about every item.
 
-* **"Disable Clean Ops"**
-  * Renames the `d3d11.dll` to `d3d11.dll.disabled` to prevent Clean Ops from loading. **Note:** You must restart the game for this change to take effect. 
-  * Manual Removal: While the game is not running, navigate to your game's root directory (e.g., `C:\Program Files (x86)\Steam\steamapps\common\Call of Duty Black Ops III`) and delete the `d3d11.dll` file.
+![Workshop Protection](images/workshop-protection.jpg)
 
-# "Logs" - Tab
+- **ALLOW** subscribes to the item on Steam and downloads it. You can unsubscribe there at any time.
+- **DENY** drops the request, nothing is downloaded.
+- **WORKSHOP** opens the item's page in the Steam overlay, so you can check it first.
 
-When selected, this opens the **"Logs"** tab.
-
-![Logs](https://github.com/user-attachments/assets/ed75be87-6042-4f35-8374-e8ef0eced126)
-
-Here you will be able to see a record of previous events and Chatlogs, which may be helpful to identify any issues. These Logs are saved to the `cleanops\logs` folder inside your game directory.
+Only allow content you trust. Maps and mods can run their own code on your PC.

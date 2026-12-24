@@ -1,70 +1,58 @@
-# Technical Details about the CleanOps Patch
+# About Clean Ops
 
-This part of the wiki explains some technical details about the CleanOps Patch.
-If you have any further questions, ask us on our [Discord](https://discord.gg/3hR2ffzhfV).
+Clean Ops is a patch for the Multiplayer of *Call of Duty: Black Ops III* on Steam. It protects you from exploits, removes known cheaters from matches, and lets players host public lobbies themselves. It also runs in Zombies and Campaign.
 
-## General Information
+If you have questions, ask on our [Discord](https://discord.gg/3hR2ffzhfV).
 
-### Purpose of the Patch
-The CleanOps T7 Patch was created to enable everyone to safely play *Call of Duty: Black Ops III*. It addresses a variety of issues, including game stability, security, and privacy. A custom anti-cheat system is also in place to combat cheaters.
+## Key Features
 
-### Key Features Explained
+### P2P Hosting
+- Any player can host a public lobby on their own PC. Every Black Ops III player can find and join it, not just Clean Ops users.
+- The game stays playable when the official servers are down or full of problems, and it doesn't depend on anyone who pays for servers.
+- How it works: [P2P Hosting](https://github.com/notnightwolf/cleanopsT7/wiki/Full-Explanation-of-the-Ingame-User-Interface#p2p-hosting)
 
-#### **p2p Hosting**
-- Allows players to host their own p2p sessions that are better protected against server exploits.
-- **Decentralized Infrastructure:** Removes the dependency on unreliable/broken official dedicated servers or the need to host servers for a separate client. Since any player can host a session, the game’s multiplayer remains accessible and independent of external financing.
-- **Community Longevity:** Ensures the game stays alive as long as there are players, as the hosting power is in the hands of the community rather than a single entity.
+> **About your IP address:** in a P2P lobby, players are connected directly. When you host, players in your lobby could see your IP address with a mod menu or network tools. When you join, the host could. Someone could use it to knock you offline (DDoS), but that's rare. A VPN like [Mullvad](https://mullvad.net/) hides it.
 
-> **⚠️ Security Warning:** Hosting a P2P session naturally requires a direct connection, which exposes your IP address to other players in the session. To protect your privacy and prevent potential network attacks, we **strongly recommend using a VPN** when hosting. 
-> 
-> *Note: High-quality services like [Mullvad VPN](https://mullvad.net/) have proven to work exceptionally well with Clean Ops, providing security without compromising connection stability.*
+### IP-Spoofing
+- Hides your IP address from other players. It is always on.
+- Hosts, players in lobbies you host, your party and friends could still see it with a mod menu or network tools.
+- With the [Connectivity Filter](https://github.com/notnightwolf/cleanopsT7/wiki/Full-Explanation-of-the-Ingame-User-Interface#security) on **Everyone** the protection is limited. Keep it on **Friends**, or use **Block all**.
 
-#### **IP-Spoofing**
-- Protects players from potential targeted attacks by masking their real IP addresses.
-- Minimizes the risk of DoS attacks or other network-based exploits.
-> You will need to have your [Settings -> Protections](https://github.com/notnightwolf/cleanopsT7/wiki/Full-Explanation-of-the-Ingame-User-Interface#protections) Settings set to either **"Friends Only"** or **"Everyone"** for your friends to be able to join your party, as the game requires the real IP address for this action. You can switch that back to your previous Setting once you reach your desired Party Size.
+### Exploit Patching
+- Blocks known exploits that crash your game, kick you or take over your PC.
+- Asks you before a server can make your game download Workshop content.
 
-> When **Advanced IP-Spoofing** is enabled, the party must be formed before queuing or joining a server.
+### Automatic Cheater Removal
+- Clean Ops has a list of confirmed cheaters. If one of them is in your public match, Clean Ops removes them.
+- Players who use a fake Steam ID are removed too.
 
-#### **Exploit Patching**
-- Addresses many well-known exploits, including those used to crash or kick players, or gain unfair advantages during gameplay.
-- Enhances the overall stability and security of the game.
+### Report System
+- Report cheaters in the [Players tab](https://github.com/notnightwolf/cleanopsT7/wiki/Full-Explanation-of-the-Ingame-User-Interface#reporting-a-player) while you are in a match with them.
+- Our team reviews the reports and decides who goes on the list.
 
-#### **Automatic Cheater Removal**
-- Integrates a database of identified cheaters.
-- Automatically disconnects cheaters in the database when they join a server.
-- Ensures an immediate improvement in the quality of matches.
+### Session Browser
+- Shows the running official servers and P2P lobbies with mode, map, country, players and ping.
+- You can search, sort and filter the list, and join with one click.
 
-#### **Performance Fixes**
-- Optimizes frame rates to address issues causing FPS drops, by disabling constant Steam DLC-Checks.
+### Join Approval
+- Clean Ops asks you before a stranger joins your party or lobby.
 
-#### **Server Browser**
-- Provides a convenient in-game tool for finding active servers.
-- Supports filtering by region and shows server details and player count for a seamless match-finding experience.
+### Stats Protection
+- In P2P lobbies you see what changed in your stats after the match and decide if it's saved. This way a malicious host can't ruin your account.
 
-#### **Report System**
-- Allows players to report suspected cheaters directly through the CleanOps UI.
-- Reports include information about the current session, the SteamID64 of the reported player, and the reporter.
-- Reports are reviewed by moderators and administrators to be added to the cheater database.
+### Performance Fixes
+- Fixes FPS drops that the game causes by constantly checking your DLCs through Steam.
 
-## Development Philosophy
-
-### Why This Patch Exists
-The CleanOps T7 Patch was born out of frustration with the current state of Call of Duty: Black Ops 3 multiplayer. Between cheaters ruining games and outdated exploits causing headaches, the goal was simple: bring the game back to life for players who want a fair and fun experience. This patch is about protecting the community, enhancing performance, and ensuring that the game remains playable for years to come.
+## Why This Patch Exists
+Clean Ops was born out of frustration with the state of the Black Ops III Multiplayer: cheaters ruined the matches, and old exploits crashed games. The goal is simple: a fair and fun game that stays playable for years to come.
 
 ## Compatibility and Limitations
+- **t7patch and similar patches:** don't use them together with Clean Ops. Clean Ops includes the security fixes of the original t7patch, and two patches that change the same parts of the game get in each other's way.
+- **Retaliation:** a cheater who gets removed might crash the session for everyone. We can't always prevent that.
+- **Connection:** public Multiplayer needs a connection to Clean Ops. If it is lost for more than a few minutes, public matches are locked until it is back. Zombies, Campaign and Custom Games still work.
 
-### Compatibility with Other Mods
-This patch is a standalone solution and includes all the security features from the original t7patch—plus additional improvements. Because of this, it conflicts with the original t7patch and similar mods.
-
-### Known Limitations
-While the patch is designed to enhance your experience, there are a few things to keep in mind:
-- If a cheater gets kicked by CleanOps, they might retaliate by crashing the session. Unfortunately, this is a possibility when dealing with bad actors in the community.
-
-## Ethical Use of the Patch
-
-### Preventing Misuse
-The patch is designed to prevent individual users from abusing any features or exploits. All actions—like kicking cheaters—are handled through a secure database. This ensures that no single player can weaponize the patch to target others unfairly.
+## Preventing Misuse
+Nobody can use Clean Ops to remove a player they don't like. Players can't change the list of cheaters, only our moderators can.
 
 ## Privacy
-- CleanOps T7 does not collect any user-specific information besides the user's SteamID64.
+What Clean Ops processes, why, and for how long is explained in our [Privacy Policy](https://cleanops.dev/documents/gdpr.html).
