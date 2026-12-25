@@ -73,7 +73,7 @@ Choose one or more reasons under **Report for cheating**, then click **SEND REPO
 | **Godmode** | Can't be killed, or is invisible |
 
 - Reports work in public Multiplayer, while you are in a match with the player.
-- One report is enough.
+- One report per player, per match is enough.
 - Please report cheating only. Insults, camping or annoying weapons are not a reason for a ban.
 - Flagged players don't need a report.
 
