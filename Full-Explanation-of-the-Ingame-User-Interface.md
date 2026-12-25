@@ -132,7 +132,7 @@ Open the page with **HOST A LOBBY** in the Sessions or Players tab.
 - **Name and Clantag:** type a clantag, a name or both, then click **APPLY**. The text above the fields says how other players see you, and when they will see the new name. An empty name brings back your Steam name. Clean Ops uses the name again after a restart.
 - **DLC Ownership:** play DLC maps you don't own, with hosts who use Clean Ops. You need the DLC files on your PC. Official servers that play DLC maps kick you while this is on.
 - **Black Market:** use DLC weapons, camos, outfits and Mega GobbleGums you don't own.
-- **Open NAT Type:** your NAT type counts as Open, so you can play with anyone.
+- **Open NAT Type:** your NAT type counts as Open, so the game doesn't refuse a connection because of it. It doesn't change your network, see [FAQ 12](https://github.com/notnightwolf/cleanopsT7/wiki/Frequently-Asked-Questions#12-why-can-my-friends-not-join-me).
 
 ## Enhancements
 
@@ -280,7 +280,7 @@ Change who has to ask under [Settings > Security > Join Approval](#security).
 
 ## Stats Protection
 
-A malicious host can change your stats, for example to level 1000, and that could get your account flagged. With Stats Protection on, Clean Ops holds back your stats after the match and shows you every change.
+A malicious host can change your stats, for example to level 1000. With Stats Protection on, Clean Ops holds back your stats after the match and shows you every change.
 
 ![Stats Protection](images/stats-protection.jpg)
 

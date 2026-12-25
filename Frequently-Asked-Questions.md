@@ -13,7 +13,7 @@ It's a **false positive**. The `d3d11.dll` is packed to protect the code from mi
 3.  **Check the quarantine:** if the file disappeared, restore it there and mark it as safe.
 4.  **Wait:** after an update it can take a few days until Windows Defender knows the new file.
 
-**Your browser blocks the download?** That has the same reason. Open the downloads list of your browser and choose to keep the file. An ad blocker can stop the download too. Then check the size of the file: if it has 0 KB or is much smaller than on the website, it isn't complete. Download it again, or use another browser.
+**Your browser blocks the download?** That has the same reason. Open the downloads list of your browser and choose to keep the file. An ad blocker can stop the download too. Then check the size of the file: if it has 0 KB or only a few KB, it isn't complete. Download it again, or use another browser.
 
 ## 2. How do I open or close the Clean Ops menu?
 
